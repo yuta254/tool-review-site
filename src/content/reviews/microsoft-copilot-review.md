@@ -53,6 +53,8 @@ Microsoft 365 Copilot は、Word・Excel・PowerPoint・Outlook・Teams など�
 | Microsoft 365 Business Premium(Copilot を含む) | ¥4,797 | ¥5,756 | Business Standard の内容に加えて、脅威からの保護や機密データの保護などのセキュリティ |
 | Microsoft 365 Copilot(大企業向け) | ¥4,497(2026年11月3日確認) | 年間契約の月払い¥4,722(同) | 大企業向けのアドオン |
 
+<figure class="article-figure"><img src="/images/figures/microsoft-copilot-review-price.svg" alt="Microsoft 365 Copilot の料金の横棒グラフ。年払いの月額相当は Copilot Business(アドオン)が¥2,698(通常¥3,148)、Business Standard が¥3,523、Business Premium が¥4,797、大企業向けが¥4,497。月払いは¥3,778・¥4,228・¥5,756。" width="760" height="427" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Microsoft 365 Copilot の料金(1ユーザーあたりの月額・税抜)(出典: この記事の表。公式情報、確認日は表のとおり)</figcaption></figure>
+
 - 同じページの「Teams が含まれないプラン」には、Business Standard(Teams なし)と Copilot Business の組み合わせが年払いで月¥3,041(月払い¥3,649)、Business Premium(Teams なし)と Copilot Business の組み合わせが年払いで月¥4,316(月払い¥5,179)と表示されています。
 - 一部の高度な AI 機能は、ライセンス料金とは別に使った分だけ課金されます。管理者は管理センターの Cost Management で、使用量の制御や支出の方針を設定できると書かれています。
 - 大企業向けのページは、2026年11月22日の確認で自動取得を拒否されたため、11月3日の値のままです。

@@ -79,6 +79,8 @@ Zapier は、複数のアプリやサービスをコードを書かずにつな�
 | Zap とアプリ接続の共有・SAML SSO | なし | なし | あり |
 | タスクの上限 | 月100 | 月750〜 | 月2,000〜 |
 
+<figure class="article-figure"><img src="/images/figures/zapier-review-plans.svg" alt="Zapier のプランの違いの表。Free は0円で月100タスク・2ステップのZapのみ・15分おきの確認、Professional は年払いで月3,224円・月750タスクから・2分おき、Team は年払いで月11,127円・月2,000タスクから・1分おき・25ユーザー。" width="760" height="492" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Zapier のプランの違い(Free・Professional・Team)(出典: この記事の表。公式情報、確認日は表のとおり)</figcaption></figure>
+
 1人で「AがあったらBする」を月100回以内なら Free、3ステップ以上の流れや条件分岐を作るなら Professional、複数人で Zap を共有するなら Team、という分かれ方です(料金ページの各プランの主な機能による)。Enterprise はユーザー数無制限・年単位のタスク上限・高度な管理機能のプランで、料金は問い合わせになります。
 - ライブチャットのサポートは Professional の月2,000タスクの段階から含まれると注記されています。
 - 非営利団体には有料プランが15%引き(従量課金分を除く)と書かれています。

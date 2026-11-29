@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="561" viewBox="0 0 760 561" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">スキャンの解像度とL判(89×127mm)の写真のピクセル数</title>
+<desc id="d">L判の写真を読み取ったときの大きさ。300dpiで約1,050×1,500ピクセル、600dpiで約2,100×3,000ピクセル、1200dpiで約4,200×6,000ピクセル。</desc>
+<rect x="0" y="0" width="760" height="561" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="560" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">スキャンの解像度とL判(89×127mm)の写真のピクセル数</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">ピクセル数は計算値。四角の大きさはピクセル数の比のとおり</text>
+<rect x="105.5" y="307.0" width="49.0" height="70.0" rx="2" fill="#93c5fd" fill-opacity="0.25" stroke="#93c5fd" stroke-width="2"/>
+<text x="130.0" y="405.0" font-size="17" fill="#111827" font-weight="bold" text-anchor="middle">300dpi</text>
+<text x="130.0" y="427.0" font-size="13.5" fill="#111827" text-anchor="middle">約1,050×1,500ピクセル</text>
+<text x="130.0" y="446.0" font-size="12.5" fill="#4b5563" text-anchor="middle">写真の複製、スライドショー、</text>
+<text x="130.0" y="465.0" font-size="12.5" fill="#4b5563" text-anchor="middle">共有に向く</text>
+<rect x="301.0" y="237.0" width="98.0" height="140.0" rx="2" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+<text x="350.0" y="405.0" font-size="17" fill="#111827" font-weight="bold" text-anchor="middle">600dpi</text>
+<text x="350.0" y="427.0" font-size="13.5" fill="#111827" text-anchor="middle">約2,100×3,000ピクセル</text>
+<text x="350.0" y="446.0" font-size="12.5" fill="#4b5563" text-anchor="middle">写真の引き伸ばし、</text>
+<text x="350.0" y="465.0" font-size="12.5" fill="#4b5563" text-anchor="middle">トリミングに向く</text>
+<rect x="492.0" y="97.0" width="196.0" height="280.0" rx="2" fill="#1d4ed8" fill-opacity="0.25" stroke="#1d4ed8" stroke-width="2"/>
+<text x="590.0" y="405.0" font-size="17" fill="#111827" font-weight="bold" text-anchor="middle">1200dpi</text>
+<text x="590.0" y="427.0" font-size="13.5" fill="#111827" text-anchor="middle">約4,200×6,000ピクセル</text>
+<text x="590.0" y="446.0" font-size="12.5" fill="#4b5563" text-anchor="middle">非常に精細。引き伸ばし・</text>
+<text x="590.0" y="465.0" font-size="12.5" fill="#4b5563" text-anchor="middle">トリミングに向く</text>
+<line x1="24" y1="479" x2="736" y2="479" stroke="#e5e7eb"/>
+<text x="24.0" y="503.0" font-size="12" fill="#4b5563">画面で見る・家族で共有するだけなら300dpi、集合写真の一人を切り出す・大きく印刷するなら600dpi以上</text>
+<text x="24.0" y="521.0" font-size="12" fill="#4b5563">用途はエプソンのフォトスキャナー(FF-680W)の公式の製品ページの説明</text>
+<text x="24.0" y="541.0" font-size="12" fill="#6b7280">出所: 2026年11月5日確認 記事の表より作成</text>
+</svg>

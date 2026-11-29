@@ -48,6 +48,8 @@ Zoom の日本語の料金ページ(zoom.us/ja/pricing)と ZoomMate の製品ペ
 | Workplace ビジネス | 2,896円 | プロのすべてに加え、参加者300名、SSO などの管理機能 |
 | ZoomMate(アドオン) | 2,633円(月払いは3,160円) | 1ユーザーあたり**月2,200のAIクレジット**。カスタムエージェント、外部データも含めた検索、Deep research、Slides・Sheets などの作成、会議のライブ音声翻訳など |
 
+<figure class="article-figure"><img src="/images/figures/zoom-ai-companion-review-plans.svg" alt="Zoom Workplace のプラン別のAI機能の表。無料のベーシックはミーティング要約・会議中の質問・My Notes が月3回まで、プロ(年払いで月2,237円・税別)とビジネス(月2,896円)は無制限。" width="760" height="527" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Zoom Workplace のプラン別のAI機能の回数(出典: この記事の表。公式情報、確認日は表のとおり)</figcaption></figure>
+
 - プロは月払いを選ぶと2,684円です(My Notes の料金ページの表示)。ビジネスの月払いの金額は、公式の料金ページで確認してください。
 - ZoomMate の年払いの金額は、ZoomMate の料金ページと製品ページでは2,633円ですが、Workplace の料金ページのアドオン欄では2,634円と表示されていました。
 - 料金ページには「すべてのアドオンは有料の基本プランが必要です」と書かれ、ZoomMate はアドオンの欄に並んでいます。一方、ZoomMate の製品ページには、Workplace ベーシックに含まれる無料の「ZoomMate ベーシック」(上の表のベーシックと同じ回数制限)も載っています。

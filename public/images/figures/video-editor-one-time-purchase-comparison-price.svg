@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="477" viewBox="0 0 760 477" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">動画編集ソフトの買い切りの価格(安い順)</title>
+<desc id="d">動画編集ソフトの買い切りの価格。VideoProc VloggerとDaVinci Resolveの無償版は0円、VideoProc Converter AI 7,880円、Filmora 8,980円、PowerDirector 2027 16,980円、Movavi Video Editor Plus 18,200円、DaVinci Resolve Studio 40,980円。</desc>
+<rect x="0" y="0" width="760" height="477" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="476" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">動画編集ソフトの買い切りの価格(安い順)</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">単位: 円(税込)。2026年11月6日の公式の表示</text>
+<text x="736.0" y="85.0" font-size="12" fill="#6b7280" text-anchor="end">サブスクの価格(参考)</text>
+<text x="24.0" y="117.0" font-size="14" fill="#111827" font-weight="bold">VideoProc Vlogger</text>
+<text x="24.0" y="134.0" font-size="12" fill="#6b7280">完全無料</text>
+<text x="242.7" y="125.5" font-size="12.5" fill="#111827">0円</text>
+<text x="736.0" y="125.0" font-size="13" fill="#111827" text-anchor="end">なし</text>
+<line x1="24" y1="141.0" x2="736" y2="141.0" stroke="#e5e7eb"/>
+<text x="24.0" y="163.0" font-size="14" fill="#111827" font-weight="bold">DaVinci Resolve 無償版</text>
+<text x="242.7" y="163.5" font-size="12.5" fill="#111827">0円</text>
+<line x1="24" y1="175.0" x2="736" y2="175.0" stroke="#e5e7eb"/>
+<text x="24.0" y="193.0" font-size="14" fill="#111827" font-weight="bold">VideoProc Converter AI</text>
+<text x="24.0" y="210.0" font-size="12" fill="#6b7280">永久ライセンス(パソコン1台)</text>
+<rect x="236.7" y="187.0" width="58.6" height="18" rx="2" fill="#1d4ed8"/>
+<text x="301.3" y="201.5" font-size="12.5" fill="#111827">7,880円</text>
+<text x="736.0" y="201.0" font-size="13" fill="#111827" text-anchor="end">年間 1年目5,280円</text>
+<line x1="24" y1="217.0" x2="736" y2="217.0" stroke="#e5e7eb"/>
+<text x="24.0" y="235.0" font-size="14" fill="#111827" font-weight="bold">Filmora</text>
+<text x="24.0" y="252.0" font-size="12" fill="#6b7280">永続ライセンス(通常9,980円の表示)</text>
+<rect x="236.7" y="229.0" width="66.8" height="18" rx="2" fill="#1d4ed8"/>
+<text x="309.5" y="243.5" font-size="12.5" fill="#111827">8,980円</text>
+<text x="736.0" y="243.0" font-size="13" fill="#111827" text-anchor="end">年間 6,980円〜</text>
+<line x1="24" y1="259.0" x2="736" y2="259.0" stroke="#e5e7eb"/>
+<text x="24.0" y="277.0" font-size="14" fill="#111827" font-weight="bold">PowerDirector 2027</text>
+<text x="24.0" y="294.0" font-size="12" fill="#6b7280">通常版・Windows</text>
+<rect x="236.7" y="271.0" width="126.3" height="18" rx="2" fill="#1d4ed8"/>
+<text x="369.1" y="285.5" font-size="12.5" fill="#111827">16,980円</text>
+<text x="736.0" y="285.0" font-size="13" fill="#111827" text-anchor="end">365 年6,700円</text>
+<line x1="24" y1="301.0" x2="736" y2="301.0" stroke="#e5e7eb"/>
+<text x="24.0" y="319.0" font-size="14" fill="#111827" font-weight="bold">Movavi Video Editor Plus</text>
+<text x="24.0" y="336.0" font-size="12" fill="#6b7280">永久ライセンス</text>
+<rect x="236.7" y="313.0" width="135.4" height="18" rx="2" fill="#1d4ed8"/>
+<text x="378.1" y="327.5" font-size="12.5" fill="#111827">18,200円</text>
+<text x="736.0" y="327.0" font-size="13" fill="#111827" text-anchor="end">1年 9,100円</text>
+<line x1="24" y1="343.0" x2="736" y2="343.0" stroke="#e5e7eb"/>
+<text x="24.0" y="361.0" font-size="14" fill="#111827" font-weight="bold">DaVinci Resolve Studio</text>
+<text x="24.0" y="378.0" font-size="12" fill="#6b7280">旧価格51,980円の表示</text>
+<rect x="236.7" y="355.0" width="304.9" height="18" rx="2" fill="#1d4ed8"/>
+<text x="547.6" y="369.5" font-size="12.5" fill="#111827">40,980円</text>
+<text x="736.0" y="369.0" font-size="13" fill="#111827" text-anchor="end">表示なし</text>
+<line x1="236.7" y1="99.0" x2="236.7" y2="385.0" stroke="#9ca3af"/>
+<line x1="24" y1="395" x2="736" y2="395" stroke="#e5e7eb"/>
+<text x="24.0" y="419.0" font-size="12" fill="#4b5563">PowerDirector は Mac 版に買い切りがない(サブスクのみ)。Filmora と VideoProc Converter AI は</text>
+<text x="24.0" y="437.0" font-size="12" fill="#4b5563">Windows 用と Mac 用でライセンスが別。セールで金額が変わることが多い</text>
+<text x="24.0" y="457.0" font-size="12" fill="#6b7280">出所: 2026年11月6日確認 記事の表より作成</text>
+</svg>

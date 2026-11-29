@@ -29,6 +29,8 @@ tags: ["AI英会話", "英会話アプリ", "スピーク", "Speak", "Talkful", 
 | ChatGPTの音声会話 | OpenAI | 無料版0円/Go月1,400円/Plus月3,000円/Pro月16,800円から | 無料版で上限付きで使える |
 | Duolingo Max | Duolingo, Inc. | 公式ヘルプに金額の記載なし(アプリ内で表示) | 確認したページに条件の記載なし |
 
+<figure class="article-figure"><img src="/images/figures/ai-english-conversation-apps-comparison-price.svg" alt="AI英会話アプリの料金の横棒グラフ。1年では ELSA Speak が11,200円、スピークと Talkful のプレミアムが19,800円、プレミアムプラスが29,800円。1か月では ChatGPT Go が1,400円、Plus が3,000円、スピークのプレミアムが3,800円。" width="760" height="638" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: AI英会話アプリの1か月・1年の料金(出典: この記事の表。各社の公式情報・App Store の表示、確認日は記事のとおり)</figcaption></figure>
+
 - App Storeの価格は、アプリ内課金の項目として載っている金額です。Google PlayやWebで申し込む場合の金額は、それぞれの申込み画面で確かめてください。
 - Talkfulの特定商取引法の表示では、料金は「各プランの申込みページに記載されている料金(税込み)」とされています。
 - ChatGPTの料金は公式の料金ページ(chatgpt.com/ja-JP/pricing/)の円表示です。

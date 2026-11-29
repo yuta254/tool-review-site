@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="421" viewBox="0 0 760 421" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Motion の料金(個人向け・チーム向け × 月払い・年払い)</title>
+<desc id="d">Motionの料金。Pro AIは個人向けが月払い49ドル・年払い月29ドル、チーム向けが1人月29ドル・年払い19ドル。Business AIは個人向けが69ドル・39ドル、チーム向けが49ドル・29ドル。</desc>
+<rect x="0" y="0" width="760" height="421" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="420" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">Motion の料金(個人向け・チーム向け × 月払い・年払い)</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">単位: 米ドル/月。年払いは1か月あたりに直した額</text>
+<rect x="24" y="68" width="14" height="14" rx="2" fill="#93c5fd"/>
+<text x="44.0" y="80.0" font-size="13" fill="#111827">月払い</text>
+<rect x="105.0" y="68" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="125.0" y="80.0" font-size="13" fill="#111827">年払い(月あたり)</text>
+<text x="736.0" y="107.0" font-size="12" fill="#6b7280" text-anchor="end">AIクレジット(1人あたり)</text>
+<text x="24.0" y="152.0" font-size="14" fill="#111827" font-weight="bold">Pro AI・個人向け</text>
+<rect x="210.2" y="129.0" width="230.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="446.5" y="141.5" font-size="12.5" fill="#111827">49ドル</text>
+<rect x="210.2" y="149.0" width="136.3" height="16" rx="2" fill="#1d4ed8"/>
+<text x="352.5" y="161.5" font-size="12.5" fill="#111827">29ドル</text>
+<text x="736.0" y="152.0" font-size="13" fill="#111827" text-anchor="end">月7,500</text>
+<line x1="24" y1="173.0" x2="736" y2="173.0" stroke="#e5e7eb"/>
+<text x="24.0" y="196.0" font-size="14" fill="#111827" font-weight="bold">Pro AI・チーム向け</text>
+<text x="24.0" y="213.0" font-size="12" fill="#6b7280">1人あたり</text>
+<rect x="210.2" y="181.0" width="136.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="352.5" y="193.5" font-size="12.5" fill="#111827">29ドル</text>
+<rect x="210.2" y="201.0" width="89.3" height="16" rx="2" fill="#1d4ed8"/>
+<text x="305.5" y="213.5" font-size="12.5" fill="#111827">19ドル</text>
+<text x="736.0" y="204.0" font-size="13" fill="#111827" text-anchor="end">月7,500</text>
+<line x1="24" y1="225.0" x2="736" y2="225.0" stroke="#e5e7eb"/>
+<text x="24.0" y="256.0" font-size="14" fill="#111827" font-weight="bold">Business AI・個人向け</text>
+<rect x="210.2" y="233.0" width="324.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="540.5" y="245.5" font-size="12.5" fill="#111827">69ドル</text>
+<rect x="210.2" y="253.0" width="183.3" height="16" rx="2" fill="#1d4ed8"/>
+<text x="399.5" y="265.5" font-size="12.5" fill="#111827">39ドル</text>
+<text x="736.0" y="256.0" font-size="13" fill="#111827" text-anchor="end">月15,000</text>
+<line x1="24" y1="277.0" x2="736" y2="277.0" stroke="#e5e7eb"/>
+<text x="24.0" y="300.0" font-size="14" fill="#111827" font-weight="bold">Business AI・チーム向け</text>
+<text x="24.0" y="317.0" font-size="12" fill="#6b7280">1人あたり</text>
+<rect x="210.2" y="285.0" width="230.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="446.5" y="297.5" font-size="12.5" fill="#111827">49ドル</text>
+<rect x="210.2" y="305.0" width="136.3" height="16" rx="2" fill="#1d4ed8"/>
+<text x="352.5" y="317.5" font-size="12.5" fill="#111827">29ドル</text>
+<text x="736.0" y="308.0" font-size="13" fill="#111827" text-anchor="end">月15,000</text>
+<line x1="210.2" y1="121.0" x2="210.2" y2="329.0" stroke="#9ca3af"/>
+<line x1="24" y1="339" x2="736" y2="339" stroke="#e5e7eb"/>
+<text x="24.0" y="363.0" font-size="12" fill="#4b5563">無料で使い続けられるプランはない(無料トライアルの案内あり、期間の記載なし)</text>
+<text x="24.0" y="381.0" font-size="12" fill="#4b5563">料金ページの目安では、1回の作業(会議の要約・メールの下書きなど)で約5クレジット</text>
+<text x="24.0" y="401.0" font-size="12" fill="#6b7280">出所: 2026年11月22日確認 記事の表より作成</text>
+</svg>

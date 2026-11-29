@@ -30,6 +30,8 @@ tags: ["動画編集ソフト", "買い切り", "永久ライセンス", "VideoP
 | Filmora | 永続ライセンス 8,980円(通常9,980円の表示) | 年間 6,980円〜 | 体験版は透かしを外せない(公式の比較表) | Windows / Mac(永続は別ライセンス) |
 | DaVinci Resolve | 無償版 0円/Studio 40,980円 | 公式ページに月額・年額の表示なし | 無償版は Ultra HD・60fps・8-bit まで | Mac / Windows / Linux |
 
+<figure class="article-figure"><img src="/images/figures/video-editor-one-time-purchase-comparison-price.svg" alt="動画編集ソフトの買い切りの価格の横棒グラフ。VideoProc Vlogger と DaVinci Resolve の無償版は0円、VideoProc Converter AI 7,880円、Filmora 8,980円、PowerDirector 2027 16,980円、Movavi Video Editor Plus 18,200円、DaVinci Resolve Studio 40,980円。" width="760" height="477" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: 動画編集ソフトの買い切りの価格(安い順)(出典: この記事の表。各社の公式情報、確認日は記事のとおり)</figcaption></figure>
+
 - PowerDirector 2027 の Ultra(パッケージ)は、公式ストアでは売っておらず、家電量販店や Amazon などで扱うと公式ページに書かれています。表の16,980円は公式ストアの「PowerDirector 2027(買い切り版)通常版」の表示です。
 - DaVinci Resolve Studio は「旧価格51,980円 → 新価格40,980円」の20%オフとして表示されていました。
 - VideoProc Converter AI の購入ページには、時期によってクーポン適用後の別の金額(確認時は6,980円)も並びます。

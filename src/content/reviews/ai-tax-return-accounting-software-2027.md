@@ -56,6 +56,8 @@ affiliateDisclosure: false
 | [やよいの青色申告 オンライン](https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/) | セルフ 年11,800円/ベーシック 年22,800円/トータル 年39,600円(年額の表示のみ) | セルフ・ベーシックは初年度0円、トータルは初年度半額(2027年3月15日までの申し込み分)。別に最大2か月の無料のお試しプラン(決算・申告機能は使えない) | 「AI(人工知能)が勘定科目を自動で推論」、レシートを「AI-OCRで即座にデータ化」 | 全プラン(機能は3プラン共通) | アプリは取引の入力とレシートの取り込み。**申告書の作成はパソコン(Windows・Mac)** |
 | [やよいの白色申告 オンライン](https://www.yayoi-kk.co.jp/shinkoku/shiroiroshinkoku/price/) | フリープラン 0円/ベーシック 年11,500円(初年度0円)/トータル 年21,000円(初年度10,500円) | **フリープランは「すべての機能がずっと無料」**(サポートは WebFAQ のみ) | 青色と同じく「AIが勘定科目を自動で推論」「AI-OCR」 | フリープランを含む全プラン | アプリは取引の入力。申告書の作成はパソコン |
 
+<figure class="article-figure"><img src="/images/figures/ai-tax-return-accounting-software-2027-price.svg" alt="確定申告の会計ソフトの年額の横棒グラフ。入口はマネーフォワードのパーソナルミニ10,800円、freee会計のスターター11,760円、やよいの青色申告 オンラインのセルフ11,800円(初年度0円)。マネーフォワードのパーソナルは12月1日から15,360円が22,560円になる。" width="760" height="907" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: 確定申告の会計ソフトの年額(税抜。マネーフォワードは12月1日の改定後も)(出典: この記事の表。各社の公式情報、確認日は記事のとおり)</figcaption></figure>
+
 ### マネーフォワードの2026年12月1日の改定
 
 マネーフォワードの[料金改定のお知らせ](https://biz.moneyforward.com/support/plan/news/20260924.html)に書かれた個人向けの改定後の料金です。2027年2〜3月に申し込む人は、改定後の料金が前提になります。

@@ -94,6 +94,8 @@ Motion の[公式料金ページ](https://www.usemotion.com/pricing)の表示で
 | Pro AI | 月49ドル | 月29ドル | 1人あたり月29ドル | 1人あたり月19ドル | AIチャット、プロジェクトとタスク、カレンダーと会議、ドキュメント、AIタスクプランナー、文章作成。AIクレジットは1人あたり月7,500 |
 | Business AI | 月69ドル | 月39ドル | 1人あたり月49ドル | 1人あたり月29ドル | Pro AI の内容に加えて、チームの稼働計画、ダッシュボードとレポート、ガントチャート、時間の記録、権限管理、優先サポートなど。AIクレジットは1人あたり月15,000 |
 
+<figure class="article-figure"><img src="/images/figures/motion-review-price.svg" alt="Motion の料金の横棒グラフ。Pro AI は個人向けが月払い49ドル・年払い月29ドル、チーム向けが1人月29ドル・年払い19ドル。Business AI は個人向けが69ドル・39ドル、チーム向けが49ドル・29ドル。" width="760" height="421" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Motion の料金(個人向け・チーム向け × 月払い・年払い)(出典: この記事の表。公式情報、確認日は記事のとおり)</figcaption></figure>
+
 - 年払いの切り替えには「Save 33%」と表示されています。年払いの金額は1か月あたりに直した額です。
 - **無料で使い続けられるプランはありません。** 料金ページには「Start your free trial. Risk free. Cancel anytime.」と無料トライアルの案内がありますが、期間や条件は書かれていません。申し込み時の表示を確認してください。
 - 無料のまま使い続けられるツールと、無料お試しだけのツールの違いは、[AIツールの無料版・お試しの見極め方](/reviews/ai-tools-free-tier-guide/)に主なツールの一覧つきでまとめています。

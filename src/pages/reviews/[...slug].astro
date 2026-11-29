@@ -11,6 +11,8 @@ import { formatDate, isoDate, readingMinutes } from '../../lib/articleMeta';
 import { categoryPath } from '../../lib/categories';
 import { extractFaq } from '../../lib/faq';
 import { ADSENSE_SLOTS } from '../../lib/ads';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 
 export async function getStaticPaths() {
   const reviews = await getCollection('reviews');
@@ -38,6 +40,14 @@ const inArticleAds = plainLen >= 2500 && (Boolean(ADSENSE_SLOTS['記事中広告
 // 本文に広告ボックスがある記事は、冒頭の広告表記を「含みます」と言い切る形にする
 const hasAds = (review.body ?? '').includes('class="affiliate-box"');
 
+// 代表画像: 本文の最初の図(<figure class="article-figure">)から作った PNG が public/images/og にあれば使う。
+// PNG は図の SVG を 1280x720 の白地に収めて書き出したもの(Google Discover の推奨: 16:9・幅1200px以上)。2026-11-29
+const firstFigAlt = (review.body ?? '').match(/<figure class="article-figure"><img [^>]*alt="([^"]*)"/)?.[1];
+const ogPng = `/images/og/${review.id}.png`;
+const ogImage = firstFigAlt && existsSync(join(process.cwd(), 'public', 'images', 'og', `${review.id}.png`))
+  ? { src: ogPng, alt: firstFigAlt }
+  : undefined;
+
 const jstIso = (d: Date) => `${isoDate(d)}T00:00:00+09:00`;
 const pageUrl = new URL(`/reviews/${review.id}/`, Astro.site).toString();
 const publisher = {
@@ -53,7 +63,7 @@ const articleLd = {
   url: pageUrl,
   mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
   inLanguage: 'ja',
-  image: new URL('/og-default.png', Astro.site).toString(),
+  image: new URL(ogImage?.src ?? '/og-default.png', Astro.site).toString(),
   // 日付は日本時間の0時として出す(サイトマップの lastmod と同じ基準)
   datePublished: jstIso(review.data.pubDate),
   ...(review.data.updatedDate && { dateModified: jstIso(review.data.updatedDate) }),
@@ -96,6 +106,7 @@ const jsonLd = {
   title={review.data.seoTitle ?? review.data.title}
   description={review.data.description}
   jsonLd={jsonLd}
+  image={ogImage}
   article={{
     publishedTime: jstIso(review.data.pubDate),
     modifiedTime: review.data.updatedDate && jstIso(review.data.updatedDate),

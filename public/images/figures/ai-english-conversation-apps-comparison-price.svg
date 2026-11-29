@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="638" viewBox="0 0 760 638" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">AI英会話アプリの料金(1か月・1年)</title>
+<desc id="d">AI英会話アプリの料金。1年ではELSA Speakが11,200円、スピークとTalkfulのプレミアムが19,800円、プレミアムプラスが29,800円。1か月ではChatGPT Goが1,400円、Plusが3,000円、スピークのプレミアムが3,800円。</desc>
+<rect x="0" y="0" width="760" height="638" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="637" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">AI英会話アプリの料金(1か月・1年)</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">単位: 円。スピーク・Talkful は App Store、ELSA Speak は公式サイトの申込み画面、</text>
+<text x="24.0" y="80.0" font-size="13" fill="#4b5563">ChatGPT は公式の料金ページの円表示</text>
+<rect x="24" y="89" width="14" height="14" rx="2" fill="#93c5fd"/>
+<text x="44.0" y="101.0" font-size="13" fill="#111827">1か月</text>
+<rect x="100.06" y="89" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="120.1" y="101.0" font-size="13" fill="#111827">1年</text>
+<text x="24.0" y="161.0" font-size="14" fill="#111827" font-weight="bold">スピーク プレミアム</text>
+<rect x="211.0" y="138.0" width="57.2" height="16" rx="2" fill="#93c5fd"/>
+<text x="274.3" y="150.5" font-size="12.5" fill="#111827">3,800円</text>
+<rect x="211.0" y="158.0" width="298.1" height="16" rx="2" fill="#1d4ed8"/>
+<text x="515.2" y="170.5" font-size="12.5" fill="#111827">19,800円</text>
+<line x1="24" y1="182.0" x2="736" y2="182.0" stroke="#e5e7eb"/>
+<text x="24.0" y="213.0" font-size="14" fill="#111827" font-weight="bold">スピーク プレミアムプラス</text>
+<rect x="211.0" y="190.0" width="87.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="304.4" y="202.5" font-size="12.5" fill="#111827">5,800円</text>
+<rect x="211.0" y="210.0" width="448.7" height="16" rx="2" fill="#1d4ed8"/>
+<text x="665.8" y="222.5" font-size="12.5" fill="#111827">29,800円</text>
+<line x1="24" y1="234.0" x2="736" y2="234.0" stroke="#e5e7eb"/>
+<text x="24.0" y="257.0" font-size="14" fill="#111827" font-weight="bold">Talkful プレミアム</text>
+<text x="24.0" y="274.0" font-size="12" fill="#6b7280">3か月9,600円</text>
+<rect x="211.0" y="262.0" width="298.1" height="16" rx="2" fill="#1d4ed8"/>
+<text x="515.2" y="274.5" font-size="12.5" fill="#111827">19,800円</text>
+<line x1="24" y1="286.0" x2="736" y2="286.0" stroke="#e5e7eb"/>
+<text x="24.0" y="309.0" font-size="14" fill="#111827" font-weight="bold">Talkful プレミアムプラス</text>
+<text x="24.0" y="326.0" font-size="12" fill="#6b7280">3か月14,400円</text>
+<rect x="211.0" y="314.0" width="448.7" height="16" rx="2" fill="#1d4ed8"/>
+<text x="665.8" y="326.5" font-size="12.5" fill="#111827">29,800円</text>
+<line x1="24" y1="338.0" x2="736" y2="338.0" stroke="#e5e7eb"/>
+<text x="24.0" y="361.0" font-size="14" fill="#111827" font-weight="bold">ELSA Speak</text>
+<text x="24.0" y="378.0" font-size="12" fill="#6b7280">永久会員36,368円</text>
+<rect x="211.0" y="346.0" width="50.9" height="16" rx="2" fill="#93c5fd"/>
+<text x="267.9" y="358.5" font-size="12.5" fill="#111827">3,380円</text>
+<rect x="211.0" y="366.0" width="168.6" height="16" rx="2" fill="#1d4ed8"/>
+<text x="385.7" y="378.5" font-size="12.5" fill="#111827">11,200円</text>
+<line x1="24" y1="390.0" x2="736" y2="390.0" stroke="#e5e7eb"/>
+<text x="24.0" y="421.0" font-size="14" fill="#111827" font-weight="bold">ChatGPT Go</text>
+<rect x="211.0" y="398.0" width="21.1" height="16" rx="2" fill="#93c5fd"/>
+<text x="238.1" y="410.5" font-size="12.5" fill="#111827">1,400円</text>
+<line x1="24" y1="442.0" x2="736" y2="442.0" stroke="#e5e7eb"/>
+<text x="24.0" y="473.0" font-size="14" fill="#111827" font-weight="bold">ChatGPT Plus</text>
+<rect x="211.0" y="450.0" width="45.2" height="16" rx="2" fill="#93c5fd"/>
+<text x="262.2" y="462.5" font-size="12.5" fill="#111827">3,000円</text>
+<line x1="24" y1="494.0" x2="736" y2="494.0" stroke="#e5e7eb"/>
+<text x="24.0" y="525.0" font-size="14" fill="#111827" font-weight="bold">ChatGPT Pro</text>
+<rect x="211.0" y="502.0" width="253.0" height="16" rx="2" fill="#93c5fd"/>
+<text x="470.0" y="514.5" font-size="12.5" fill="#111827">16,800円〜</text>
+<line x1="211.0" y1="130.0" x2="211.0" y2="546.0" stroke="#9ca3af"/>
+<line x1="24" y1="556" x2="736" y2="556" stroke="#e5e7eb"/>
+<text x="24.0" y="580.0" font-size="12" fill="#4b5563">Talkful は3か月と1年のプラン。ChatGPT は月額の表示のみ。Duolingo Max は公式ヘルプに金額の記載なし</text>
+<text x="24.0" y="598.0" font-size="12" fill="#4b5563">ELSA Speak はトップページの比較表に「年間プランの場合 27,800円(月2,316円)」の表示もある</text>
+<text x="24.0" y="618.0" font-size="12" fill="#6b7280">出所: 2026年11月6日確認 記事の表より作成</text>
+</svg>

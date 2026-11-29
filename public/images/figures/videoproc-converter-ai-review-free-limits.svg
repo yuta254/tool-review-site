@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="751" viewBox="0 0 760 751" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">VideoProc Converter AI の無料版と有料版の制限</title>
+<desc id="d">VideoProc Converter AIの無料版は、変換・圧縮・編集が5分未満のファイルまで、AI機能は透かしなしの書き出しが5本(写真は5枚)まで、画面録画は透かしあり、ダウンロードは10本まで・1080p未満。有料版は制限なし。</desc>
+<rect x="0" y="0" width="760" height="751" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="750" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">VideoProc Converter AI の無料版と有料版の制限</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">公式の購入ページの「有料版VS無料版」の表より(日本語版は2026年11月12日確認)</text>
+<rect x="357.0" y="81" width="185.0" height="34" rx="4" fill="#64748b"/>
+<text x="449.5" y="104.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">無料版</text>
+<rect x="548.0" y="81" width="185.0" height="34" rx="4" fill="#1d4ed8"/>
+<text x="640.5" y="104.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">有料版</text>
+<text x="28.0" y="143.0" font-size="13.5" fill="#111827" font-weight="bold">動画の高画質化・フレーム補間・手ぶれ補正</text>
+<text x="28.0" y="160.0" font-size="12" fill="#6b7280">AI機能</text>
+<rect x="357.0" y="124.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="143.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">透かしなしの書き出しは</text>
+<text x="449.5" y="160.0" font-size="12.5" fill="#78350f" text-anchor="middle">各5本まで</text>
+<rect x="548.0" y="124.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="151.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="195.0" font-size="13.5" fill="#111827" font-weight="bold">写真の高画質化(最大4倍)</text>
+<text x="28.0" y="212.0" font-size="12" fill="#6b7280">AI機能</text>
+<rect x="357.0" y="176.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="195.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">透かしなしの書き出しは</text>
+<text x="449.5" y="212.0" font-size="12.5" fill="#78350f" text-anchor="middle">5枚まで</text>
+<rect x="548.0" y="176.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="203.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="247.0" font-size="13.5" fill="#111827" font-weight="bold">雑音の除去・ボーカルと伴奏の分離</text>
+<text x="28.0" y="264.0" font-size="12" fill="#6b7280">AI機能</text>
+<rect x="357.0" y="228.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="247.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">動画は透かしなし5本まで</text>
+<text x="449.5" y="264.0" font-size="12.5" fill="#78350f" text-anchor="middle">音声は5分まで</text>
+<rect x="548.0" y="228.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="255.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="299.0" font-size="13.5" fill="#111827" font-weight="bold">形式・コーデックの変換</text>
+<text x="28.0" y="316.0" font-size="12" fill="#6b7280">動画変換(4K MP4 などへの出力を含む)</text>
+<rect x="357.0" y="280.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="307.5" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">5分未満のファイル</text>
+<rect x="548.0" y="280.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="307.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="351.0" font-size="13.5" fill="#111827" font-weight="bold">サイズの指定、ビットレートなどの調整</text>
+<text x="28.0" y="368.0" font-size="12" fill="#6b7280">動画圧縮</text>
+<rect x="357.0" y="332.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="359.5" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">5分未満のファイル</text>
+<rect x="548.0" y="332.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="359.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="403.0" font-size="13.5" fill="#111827" font-weight="bold">カット・結合・回転・速度変更など</text>
+<text x="28.0" y="420.0" font-size="12" fill="#6b7280">編集</text>
+<rect x="357.0" y="384.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="403.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">5分未満のファイル</text>
+<text x="449.5" y="420.0" font-size="12.5" fill="#78350f" text-anchor="middle">(英語版の表)</text>
+<rect x="548.0" y="384.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="411.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="455.0" font-size="13.5" fill="#111827" font-weight="bold">画面・Webカメラ・音声の録画</text>
+<text x="28.0" y="472.0" font-size="12" fill="#6b7280">画面録画</text>
+<rect x="357.0" y="436.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="463.5" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">透かしあり</text>
+<rect x="548.0" y="436.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="463.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">透かしなし</text>
+<text x="28.0" y="507.0" font-size="13.5" fill="#111827" font-weight="bold">対応サイト</text>
+<text x="28.0" y="524.0" font-size="12" fill="#6b7280">ダウンロード</text>
+<rect x="357.0" y="488.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="515.5" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">10以上</text>
+<rect x="548.0" y="488.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="515.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">1000以上</text>
+<text x="28.0" y="559.0" font-size="13.5" fill="#111827" font-weight="bold">保存できる本数</text>
+<text x="28.0" y="576.0" font-size="12" fill="#6b7280">ダウンロード</text>
+<rect x="357.0" y="540.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="559.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">10本まで</text>
+<text x="449.5" y="576.0" font-size="12.5" fill="#78350f" text-anchor="middle">(M3U8形式は3回まで)</text>
+<rect x="548.0" y="540.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="567.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<text x="28.0" y="611.0" font-size="13.5" fill="#111827" font-weight="bold">保存時に選べる解像度</text>
+<text x="28.0" y="628.0" font-size="12" fill="#6b7280">ダウンロード</text>
+<rect x="357.0" y="592.0" width="185.0" height="46" rx="4" fill="#fef3c7"/>
+<text x="449.5" y="619.5" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">1080p未満</text>
+<rect x="548.0" y="592.0" width="185.0" height="46" rx="4" fill="#dcfce7"/>
+<text x="640.5" y="619.5" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">制限なし</text>
+<line x1="24" y1="651" x2="736" y2="651" stroke="#e5e7eb"/>
+<text x="24.0" y="675.0" font-size="12" fill="#4b5563">無料版に使える期間の期限は書かれていない。制限は「長さ」「本数」「透かし」の3種類</text>
+<text x="24.0" y="693.0" font-size="12" fill="#4b5563">1080p未満はダウンロードで保存するときの解像度。変換・圧縮の欄に解像度の制限はなく、</text>
+<text x="24.0" y="711.0" font-size="12" fill="#4b5563">表を読む限り、5分未満の動画なら無料版でも1080pや4Kで書き出せる</text>
+<text x="24.0" y="731.0" font-size="12" fill="#6b7280">出所: 2026年11月12日確認 記事の表より作成</text>
+</svg>

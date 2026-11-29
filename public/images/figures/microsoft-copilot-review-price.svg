@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="427" viewBox="0 0 760 427" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Microsoft 365 Copilot の料金(1ユーザーあたりの月額)</title>
+<desc id="d">Microsoft 365 Copilotの料金。年払いの月額相当はCopilot Business(アドオン)が2,698円(通常3,148円)、Business Standardが3,523円、Business Premiumが4,797円、大企業向けが4,497円。</desc>
+<rect x="0" y="0" width="760" height="427" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="426" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">Microsoft 365 Copilot の料金(1ユーザーあたりの月額)</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">単位: 円(消費税抜き)。中小企業向けは Teams が含まれるプランの表示</text>
+<rect x="24" y="68" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="44.0" y="80.0" font-size="13" fill="#111827">年払い(月額相当)</text>
+<rect x="166.36" y="68" width="14" height="14" rx="2" fill="#93c5fd"/>
+<text x="186.4" y="80.0" font-size="13" fill="#111827">月払い</text>
+<text x="24.0" y="132.0" font-size="14" fill="#111827" font-weight="bold">Copilot Business(アドオン)</text>
+<text x="24.0" y="149.0" font-size="12" fill="#6b7280">通常¥3,148。割引は初年度のみ</text>
+<rect x="288.9" y="117.0" width="183.3" height="16" rx="2" fill="#1d4ed8"/>
+<text x="478.2" y="129.5" font-size="12.5" fill="#111827">¥2,698</text>
+<rect x="288.9" y="137.0" width="256.7" height="16" rx="2" fill="#93c5fd"/>
+<text x="551.6" y="149.5" font-size="12.5" fill="#111827">¥3,778</text>
+<line x1="24" y1="161.0" x2="736" y2="161.0" stroke="#e5e7eb"/>
+<text x="24.0" y="192.0" font-size="14" fill="#111827" font-weight="bold">Business Standard(Copilot を含む)</text>
+<rect x="288.9" y="169.0" width="239.4" height="16" rx="2" fill="#1d4ed8"/>
+<text x="534.3" y="181.5" font-size="12.5" fill="#111827">¥3,523</text>
+<rect x="288.9" y="189.0" width="287.3" height="16" rx="2" fill="#93c5fd"/>
+<text x="582.2" y="201.5" font-size="12.5" fill="#111827">¥4,228</text>
+<line x1="24" y1="213.0" x2="736" y2="213.0" stroke="#e5e7eb"/>
+<text x="24.0" y="244.0" font-size="14" fill="#111827" font-weight="bold">Business Premium(Copilot を含む)</text>
+<rect x="288.9" y="221.0" width="326.0" height="16" rx="2" fill="#1d4ed8"/>
+<text x="620.8" y="233.5" font-size="12.5" fill="#111827">¥4,797</text>
+<rect x="288.9" y="241.0" width="391.1" height="16" rx="2" fill="#93c5fd"/>
+<text x="686.0" y="253.5" font-size="12.5" fill="#111827">¥5,756</text>
+<line x1="24" y1="265.0" x2="736" y2="265.0" stroke="#e5e7eb"/>
+<text x="24.0" y="288.0" font-size="14" fill="#111827" font-weight="bold">Microsoft 365 Copilot(大企業向け)</text>
+<text x="24.0" y="305.0" font-size="12" fill="#6b7280">11月3日確認。月払いは年間契約の月払い</text>
+<rect x="288.9" y="273.0" width="305.6" height="16" rx="2" fill="#1d4ed8"/>
+<text x="600.5" y="285.5" font-size="12.5" fill="#111827">¥4,497</text>
+<rect x="288.9" y="293.0" width="320.9" height="16" rx="2" fill="#93c5fd"/>
+<text x="615.7" y="305.5" font-size="12.5" fill="#111827">¥4,722</text>
+<line x1="288.9" y1="109.0" x2="288.9" y2="317.0" stroke="#9ca3af"/>
+<line x1="24" y1="327" x2="736" y2="327" stroke="#e5e7eb"/>
+<text x="24.0" y="351.0" font-size="12" fill="#4b5563">Copilot Chat は対象の Microsoft 365 プランに追加費用なしで含まれる</text>
+<text x="24.0" y="369.0" font-size="12" fill="#4b5563">Copilot Business の¥2,698は2026年7月1日〜12月31日の割引(年間契約が必要、既存の対象ビジネスプランの顧客のみ)</text>
+<text x="24.0" y="387.0" font-size="12" fill="#4b5563">Copilot Business はアドオンなので、もとの Microsoft 365 Business プランの料金が別にかかる</text>
+<text x="24.0" y="407.0" font-size="12" fill="#6b7280">出所: 2026年11月22日確認(大企業向けは11月3日) 記事の表より作成</text>
+</svg>

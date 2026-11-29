@@ -48,6 +48,8 @@ v0 の[公式料金ページ](https://v0.app/pricing)の表示です。ドル建
 | v0 Max | 4ドル | 5ドル | 0.20ドル | 20ドル |
 | v0 Max Fast | 8ドル | 10ドル | 0.40ドル | 40ドル |
 
+<figure class="article-figure"><img src="/images/figures/v0-review-token-price.svg" alt="v0のモデルごとのトークン単価の横棒グラフ。100万トークンあたりの入力・出力は、v0 Miniが0.10ドル・0.50ドル、v0 Proが2ドル・10ドル、v0 Maxが4ドル・20ドル、v0 Max Fastが8ドル・40ドル。" width="760" height="421" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: v0のモデルごとのトークン単価(100万トークンあたり)(出典: この記事の表。公式情報、確認日は記事のとおり)</figcaption></figure>
+
 v0 Mini は入力が27.2万トークンを超えると単価が上がります(入力0.20ドルなど)。FAQには「プロンプトが短くても入力トークンが多くなる理由」という項目があり、入力にはプロンプト以外の内容も含まれることがうかがえます。
 
 ## 公式情報の確認表

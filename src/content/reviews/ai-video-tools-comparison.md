@@ -71,6 +71,8 @@ Pikaは、テキストや画像、またはその組み合わせから数秒単�
 | Fancy | $95〜 | $76〜 | 8,550〜 | あり |
 | Enterprise | 要問い合わせ | 要問い合わせ | 個別 | あり |
 
+<figure class="article-figure"><img src="/images/figures/ai-video-tools-comparison-runway-pika.svg" alt="Runway と Pika の有料プランの横棒グラフ。月払いでは Pika Starter 10ドル(900クレジット)、Runway Standard 15ドル(625クレジット)、Pika Creator と Runway Pro が35ドル、Pika Fancy(95ドルから)と Runway Max が95ドル。" width="760" height="525" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Runway と Pika の有料プランの料金と毎月のクレジット(出典: この記事の Runway・Pika の表。各社の公式情報、確認日は記事のとおり)</figcaption></figure>
+
 - 料金ページの例では、Pika 2.5 で5秒・720pの動画1本が20クレジットです。モデルごとの最大の長さは、確認した料金ページには書かれていませんでした
 - プランのクレジットは請求期間ごとに更新され、繰り越されません。別に買い足したクレジットは購入から365日有効です
 - 公式のFAQでは、無料プランで書き出した動画にも透かし(ウォーターマーク)は入らないとされています

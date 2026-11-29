@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="527" viewBox="0 0 760 527" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Zoom Workplace のプラン別のAI機能の回数</title>
+<desc id="d">Zoom Workplaceのプラン別のAI機能。無料のベーシックはミーティング要約・会議中の質問・My Notesが月3回まで、プロ(月2,237円)とビジネス(月2,896円)は無制限。</desc>
+<rect x="0" y="0" width="760" height="527" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="526" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">Zoom Workplace のプラン別のAI機能の回数</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">料金は消費税別、年払いの場合の1ユーザーあたり月額(2026年11月12日確認)</text>
+<rect x="217.0" y="81" width="168.0" height="34" rx="4" fill="#64748b"/>
+<text x="301.0" y="104.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">ベーシック</text>
+<rect x="391.0" y="81" width="168.0" height="34" rx="4" fill="#1d4ed8"/>
+<text x="475.0" y="104.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">プロ</text>
+<rect x="565.0" y="81" width="168.0" height="34" rx="4" fill="#1d4ed8"/>
+<text x="649.0" y="104.0" font-size="14" fill="#ffffff" font-weight="bold" text-anchor="middle">ビジネス</text>
+<text x="28.0" y="151.5" font-size="13.5" fill="#111827" font-weight="bold">料金</text>
+<rect x="217.0" y="124.0" width="168.0" height="46" rx="4" fill="#eff6ff"/>
+<text x="301.0" y="151.5" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">無料</text>
+<rect x="391.0" y="124.0" width="168.0" height="46" rx="4" fill="#eff6ff"/>
+<text x="475.0" y="143.0" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">2,237円</text>
+<text x="475.0" y="160.0" font-size="12.5" fill="#111827" text-anchor="middle">月払いは2,684円</text>
+<rect x="565.0" y="124.0" width="168.0" height="46" rx="4" fill="#eff6ff"/>
+<text x="649.0" y="151.5" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">2,896円</text>
+<text x="28.0" y="195.0" font-size="13.5" fill="#111827" font-weight="bold">ミーティング要約</text>
+<rect x="217.0" y="176.0" width="168.0" height="29" rx="4" fill="#fef3c7"/>
+<text x="301.0" y="195.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">主催した会議で月3回</text>
+<rect x="391.0" y="176.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="475.0" y="195.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限</text>
+<rect x="565.0" y="176.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="649.0" y="195.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限(プロと同じ)</text>
+<text x="28.0" y="230.0" font-size="13.5" fill="#111827" font-weight="bold">会議中の質問</text>
+<rect x="217.0" y="211.0" width="168.0" height="29" rx="4" fill="#fef3c7"/>
+<text x="301.0" y="230.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">月3回</text>
+<rect x="391.0" y="211.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="475.0" y="230.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限</text>
+<rect x="565.0" y="211.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="649.0" y="230.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限(プロと同じ)</text>
+<text x="28.0" y="265.0" font-size="13.5" fill="#111827" font-weight="bold">My Notes</text>
+<rect x="217.0" y="246.0" width="168.0" height="29" rx="4" fill="#fef3c7"/>
+<text x="301.0" y="265.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">月3回</text>
+<rect x="391.0" y="246.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="475.0" y="265.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限</text>
+<rect x="565.0" y="246.0" width="168.0" height="29" rx="4" fill="#dcfce7"/>
+<text x="649.0" y="265.0" font-size="12.5" fill="#14532d" font-weight="bold" text-anchor="middle">無制限(プロと同じ)</text>
+<text x="28.0" y="300.0" font-size="13.5" fill="#111827" font-weight="bold">要約テンプレートの作成</text>
+<rect x="217.0" y="281.0" width="168.0" height="29" rx="4" fill="#f3f4f6"/>
+<text x="301.0" y="300.0" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<rect x="391.0" y="281.0" width="168.0" height="29" rx="4" fill="#eff6ff"/>
+<text x="475.0" y="300.0" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">月8回</text>
+<rect x="565.0" y="281.0" width="168.0" height="29" rx="4" fill="#eff6ff"/>
+<text x="649.0" y="300.0" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">プロと同じ</text>
+<text x="28.0" y="335.0" font-size="13.5" fill="#111827" font-weight="bold">AIクエリ</text>
+<rect x="217.0" y="316.0" width="168.0" height="29" rx="4" fill="#fef3c7"/>
+<text x="301.0" y="335.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">月20件</text>
+<rect x="391.0" y="316.0" width="168.0" height="29" rx="4" fill="#f3f4f6"/>
+<text x="475.0" y="335.0" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<rect x="565.0" y="316.0" width="168.0" height="29" rx="4" fill="#f3f4f6"/>
+<text x="649.0" y="335.0" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<text x="28.0" y="370.0" font-size="13.5" fill="#111827" font-weight="bold">会議の長さ</text>
+<rect x="217.0" y="351.0" width="168.0" height="29" rx="4" fill="#fef3c7"/>
+<text x="301.0" y="370.0" font-size="12.5" fill="#78350f" font-weight="bold" text-anchor="middle">1回40分まで</text>
+<rect x="391.0" y="351.0" width="168.0" height="29" rx="4" fill="#f3f4f6"/>
+<text x="475.0" y="370.0" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<rect x="565.0" y="351.0" width="168.0" height="29" rx="4" fill="#f3f4f6"/>
+<text x="649.0" y="370.0" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<text x="28.0" y="413.5" font-size="13.5" fill="#111827" font-weight="bold">ビジネスで加わるもの</text>
+<rect x="217.0" y="386.0" width="168.0" height="46" rx="4" fill="#f3f4f6"/>
+<text x="301.0" y="413.5" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<rect x="391.0" y="386.0" width="168.0" height="46" rx="4" fill="#f3f4f6"/>
+<text x="475.0" y="413.5" font-size="12.5" fill="#6b7280" font-weight="bold" text-anchor="middle">—</text>
+<rect x="565.0" y="386.0" width="168.0" height="46" rx="4" fill="#eff6ff"/>
+<text x="649.0" y="405.0" font-size="12.5" fill="#111827" font-weight="bold" text-anchor="middle">参加者300名</text>
+<text x="649.0" y="422.0" font-size="12.5" fill="#111827" text-anchor="middle">SSO などの管理機能</text>
+<line x1="24" y1="445" x2="736" y2="445" stroke="#e5e7eb"/>
+<text x="24.0" y="469.0" font-size="12" fill="#4b5563">— は記事の表に記載のないもの。有料の契約でも、ベーシックのライセンスを割り当てられた人にはAI機能が適用されない</text>
+<text x="24.0" y="487.0" font-size="12" fill="#4b5563">ZoomMate(有料アドオン)は年払い2,633円(月払い3,160円)で、1ユーザーあたり月2,200のAIクレジット</text>
+<text x="24.0" y="507.0" font-size="12" fill="#6b7280">出所: 2026年11月12日確認 記事の表より作成</text>
+</svg>

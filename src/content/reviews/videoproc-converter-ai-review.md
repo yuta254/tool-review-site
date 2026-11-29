@@ -69,6 +69,8 @@ VideoProc Converter AI(旧名:VideoProc)は、**動画の変換・圧縮・簡�
 | ダウンロード | 保存できる本数 | 10本まで(M3U8形式は3回まで) | 制限なし |
 | ダウンロード | 保存時に選べる解像度 | 1080p未満 | 制限なし |
 
+<figure class="article-figure"><img src="/images/figures/videoproc-converter-ai-review-free-limits.svg" alt="VideoProc Converter AI の無料版と有料版の制限の表。無料版は変換・圧縮・編集が5分未満のファイルまで、AI機能は透かしなしの書き出しが5本(写真は5枚)まで、画面録画は透かしあり、ダウンロードは10本まで・1080p未満。有料版は制限なし。" width="760" height="751" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: VideoProc Converter AI の無料版と有料版の制限(出典: この記事の表。公式情報、確認日は記事のとおり)</figcaption></figure>
+
 ### よく調べられている点
 
 - **1920×1080(1080p)は無料版で扱える?**:比較表で「1080p未満」とされているのは、**ダウンロード機能で保存するときの解像度**です。変換・圧縮の欄には解像度の制限はなく、「4K MP4などへの出力」も含めて「5分未満」という長さの制限が書かれています。つまり表を読む限り、**5分未満の動画なら、無料版でも1080pや4Kで書き出せる**ことになります。

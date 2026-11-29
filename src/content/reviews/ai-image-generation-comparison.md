@@ -28,6 +28,8 @@ tags: ["Adobe Firefly", "Ideogram", "Leonardo AI", "Midjourney", "画像生成AI
 | 生成画像の公開 | 確認したページに記載なし | 無料プランと旧Basicは公開。Plus・Pro・Team・Enterpriseは公開するまで非公開 | 無料は公開(他のユーザーがコピー・リミックス可)。有料は非公開にできる | 標準では公開。midjourney.com 上で非公開にする Stealth Mode は Pro・Mega のみ |
 | 商用利用(規約・ヘルプの記載) | Firefly のモデルの生成物は商用利用に適しているとアドビが説明。パートナーモデルの生成物は利用者が判断 | 規約では生成物の所有権を主張せず、商用を含む利用を制限しないとしたうえで、商用利用から生じる責任は負わないとしている | 生成物は商用目的で使える。有料プランで非公開にして生成した場合は権利をユーザーが持つと説明 | 作成した画像は法律が許す範囲で利用者のもの。年間売上100万米ドル超の会社は Pro か Mega が必要 |
 
+<figure class="article-figure"><img src="/images/figures/ai-image-generation-comparison-plans.svg" alt="画像生成AI 4種の比較表。有料の入口は Firefly Standard が月1,580円、Ideogram Plus が月20ドル、Leonardo AI Essential が月12ドル、Midjourney Basic が月10ドルで、Midjourney だけ無料プランがない。" width="760" height="454" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: 画像生成AI 4種の無料枠・有料の入口・生成画像の公開・商用利用(出典: この記事の表。各社の公式情報、確認日は記事のとおり)</figcaption></figure>
+
 料金はドル建て(Firefly のみ日本円・税込)で、2026年11月3日時点の公式ページ・公式ヘルプの表示です。このうち Adobe Firefly の料金・無料生成・商用利用の説明と、Leonardo AI の無料プランの1日150トークン・公開設定・商用利用の説明は、2026年11月12日に公式ページ・公式ヘルプで再確認しました。Ideogram は公式ヘルプのプラン一覧(2026年10月15日時点の表示)と利用規約(2024年8月14日改定)で確認しました。
 
 ## 比較の観点

@@ -89,6 +89,8 @@ Adobe Firefly は、アドビの生成 AI のサービスです。文章の指�
 | Pro Plus(12月6日までに特別価格で始めた場合) | 55,440円 | 134,640円 |
 | Premium | 380,160円 | 760,320円 |
 
+<figure class="article-figure"><img src="/images/figures/adobe-firefly-review-total-cost.svg" alt="Adobe Firefly の1年・2年の総額の横棒グラフ。1年では Standard が18,960円、Pro が38,160円(12月6日までに特別価格で始めると28,614円)、Pro Plus が79,200円(同55,440円)。" width="760" height="461" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: Adobe Firefly の1年・2年の総額(Premium は注記)(出典: この記事の表。公式情報、確認日は記事のとおり)</figcaption></figure>
+
 特別価格で始めると、Pro は1年で9,546円、Pro Plus は23,760円少なくなります。どちらも2年目は通常の金額の12か月分です。クレジットは繰り越せないため、毎月の生成の量に合わせてプランを選ぶと、使い残しが少なくなります。
 
 ## 条件別の選び方

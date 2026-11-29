@@ -78,6 +78,8 @@ Converter AI は、公式サイトで「動画処理」の製品として紹介�
 | パソコンの操作画面を録画したい | Converter AI | 画面録画は Converter AI の機能(無料版は透かし入り) |
 | スマホだけで編集したい | VideoProc Editor(アプリ) | スマホ向けの無料の編集アプリとして、Vlogger と並べて公式サイトで紹介されている |
 
+<figure class="article-figure"><img src="/images/figures/videoproc-vlogger-vs-converter-ai-choice.svg" alt="VideoProc Vlogger と Converter AI の使い分けの図。動画をつないで1本にまとめる・長い動画を無料で編集するなら Vlogger、容量の圧縮・AV1 や ProRes での書き出し・古い動画や暗い動画の画質・画面録画なら Converter AI(有料版は年間5,280円〜/永久7,880円)、スマホだけなら VideoProc Editor。" width="760" height="525" loading="lazy" decoding="async" style="max-width:100%;height:auto;"><figcaption>図: VideoProc Vlogger と Converter AI の使い分け(出典: この記事の表。公式情報、確認日は記事のとおり)</figcaption></figure>
+
 **両方を使い分ける**こともできます。たとえば、Vlogger で編集して書き出した動画がメールやチャットで送るには大きすぎるとき、Converter AI で容量を小さくする、という分け方です。容量を小さくする設定の考え方は[動画の容量を小さくする方法の記事](/reviews/video-compress-file-size/)にまとめました。
 
 ほかの編集ソフトと比べたい場合は、[CapCutの記事](/reviews/capcut-review/)や[AI動画ツール5種の比較](/reviews/ai-video-tools-comparison/)も参考にしてください。

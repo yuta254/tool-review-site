@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="525" viewBox="0 0 760 525" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">VideoProc Vlogger と Converter AI の使い分け</title>
+<desc id="d">VideoProc VloggerとConverter AIの使い分け。動画をつないで1本にまとめる・長い動画を無料で編集するならVlogger、容量の圧縮・AV1やProResでの書き出し・古い動画や暗い動画の画質・画面録画ならConverter AI、スマホだけならVideoProc Editor。</desc>
+<rect x="0" y="0" width="760" height="525" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="524" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24.0" y="38.0" font-size="19" fill="#111827" font-weight="bold">VideoProc Vlogger と Converter AI の使い分け</text>
+<text x="24.0" y="59.0" font-size="13" fill="#4b5563">記事の表「条件で分ける選び方」より(公式の記載から)</text>
+<rect x="24.0" y="83" width="348.0" height="54" rx="6" fill="#1d4ed8"/>
+<text x="38.0" y="106.0" font-size="16" fill="#ffffff" font-weight="bold">VideoProc Vlogger</text>
+<text x="38.0" y="126.0" font-size="12.5" fill="#ffffff">料金: 無料(公式FAQで「完全無料」)</text>
+<rect x="24.0" y="145" width="348.0" height="69" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="24.0" y="145" width="4" height="69" rx="2" fill="#1d4ed8"/>
+<text x="40.0" y="166.0" font-size="13.5" fill="#111827" font-weight="bold">撮った動画をつないで、文字や音楽を</text>
+<text x="40.0" y="183.0" font-size="13.5" fill="#111827" font-weight="bold">入れて1本にまとめたい</text>
+<text x="40.0" y="201.0" font-size="12" fill="#4b5563">タイムライン編集・テキスト・BGM・トランジション</text>
+<rect x="24.0" y="220" width="348.0" height="52" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="24.0" y="220" width="4" height="52" rx="2" fill="#1d4ed8"/>
+<text x="40.0" y="241.0" font-size="13.5" fill="#111827" font-weight="bold">お金をかけずに長い動画を編集したい</text>
+<text x="40.0" y="259.0" font-size="12" fill="#4b5563">長さ・サイズ・解像度の制限なし(公式FAQ)</text>
+<rect x="388.0" y="83" width="348.0" height="54" rx="6" fill="#0f766e"/>
+<text x="402.0" y="106.0" font-size="16" fill="#ffffff" font-weight="bold">VideoProc Converter AI</text>
+<text x="402.0" y="126.0" font-size="12.5" fill="#ffffff">無料版あり。有料版は年間5,280円〜/永久7,880円</text>
+<rect x="388.0" y="145" width="348.0" height="69" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="388.0" y="145" width="4" height="69" rx="2" fill="#0f766e"/>
+<text x="404.0" y="166.0" font-size="13.5" fill="#111827" font-weight="bold">動画が重すぎて送れない・</text>
+<text x="404.0" y="183.0" font-size="13.5" fill="#111827" font-weight="bold">保存先がいっぱい</text>
+<text x="404.0" y="201.0" font-size="12" fill="#4b5563">目標サイズの指定ができる圧縮機能</text>
+<rect x="388.0" y="220" width="348.0" height="69" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="388.0" y="220" width="4" height="69" rx="2" fill="#0f766e"/>
+<text x="404.0" y="241.0" font-size="13.5" fill="#111827" font-weight="bold">AV1 や ProRes など特定の形式を</text>
+<text x="404.0" y="258.0" font-size="13.5" fill="#111827" font-weight="bold">指定された</text>
+<text x="404.0" y="276.0" font-size="12" fill="#4b5563">Vlogger の書き出しは MP4・MKV に限られる</text>
+<rect x="388.0" y="295" width="348.0" height="52" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="388.0" y="295" width="4" height="52" rx="2" fill="#0f766e"/>
+<text x="404.0" y="316.0" font-size="13.5" fill="#111827" font-weight="bold">古い動画・暗い動画の画質を整えたい</text>
+<text x="404.0" y="334.0" font-size="12" fill="#4b5563">AI高画質化・フレーム補間・雑音の除去</text>
+<rect x="388.0" y="353" width="348.0" height="52" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<rect x="388.0" y="353" width="4" height="52" rx="2" fill="#0f766e"/>
+<text x="404.0" y="374.0" font-size="13.5" fill="#111827" font-weight="bold">パソコンの操作画面を録画したい</text>
+<text x="404.0" y="392.0" font-size="12" fill="#4b5563">画面録画(無料版は透かし入り)</text>
+<rect x="24" y="415" width="712" height="36" rx="5" fill="#f8fafc" stroke="#e5e7eb"/>
+<text x="38.0" y="438.0" font-size="13.5" fill="#111827" font-weight="bold">スマホだけで編集したい → VideoProc Editor(iOS・Android の無料の編集アプリ)</text>
+<line x1="24" y1="461" x2="736" y2="461" stroke="#e5e7eb"/>
+<text x="24.0" y="485.0" font-size="12" fill="#4b5563">両方を使い分ける例: Vlogger で編集して書き出した動画が大きすぎるとき、Converter AI で容量を小さくする</text>
+<text x="24.0" y="505.0" font-size="12" fill="#6b7280">出所: 2026年11月5日確認 記事の表より作成</text>
+</svg>
