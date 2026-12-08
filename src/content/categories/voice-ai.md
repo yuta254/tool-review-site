@@ -7,7 +7,7 @@ summary: "音声合成・読み上げ・会議のノイズ除去・音楽生成�
 
 音声のツールは、文章から声を作る「音声合成」、手元の文章を聞くための「読み上げ」、通話の雑音を消す「ノイズ除去」、曲を作る「音楽生成」、話す練習をする「英会話」で、役目がはっきり分かれます。まず目的に合う種類を決めてから比べます。
 
-**ナレーションを作るなら、無料版で商用利用できるかと日本語のモデルを確かめます。** ElevenLabsは無料プランに商用ライセンスがなく、日本語はEleven v4・v3・Multilingual v2・Flash v2.5が対応とされています([ElevenLabs](/reviews/elevenlabs-review/))。Murf AIは無料版が10分までで、ダウンロードと商用利用ができません。PowerPoint・Googleスライドとの連携はBusiness以上です([Murf AI](/reviews/murf-ai-review/))。
+**ナレーションを作るなら、無料版で商用利用できるかと日本語のモデルを確かめます。** ElevenLabsは無料プランに商用ライセンスがなく、日本語はEleven v4・v3・Multilingual v2・Flash v2.5が対応とされています([ElevenLabs](/reviews/elevenlabs-review/))。Murf AIは無料版が10分までで、ダウンロードと商用利用ができません。PowerPoint・Googleスライドとの連携はBusiness以上です([Murf AI](/reviews/elevenlabs-review/#murf-ai-との違い))。
 
 **手元の記事やPDFを聞きたいだけなら、読み上げアプリが目的に合います。** Speechifyは無料版が最大1.5倍速・音声10種類で、Premiumで最大5倍速と、紙の文字を読み取って読み上げる機能が付きます。確認したページでは日本語の音声が名指しされていません([Speechify](/reviews/speechify-review/))。
 
@@ -22,7 +22,7 @@ summary: "音声合成・読み上げ・会議のノイズ除去・音楽生成�
 | 製品 | 無料枠 | 最安の有料 | 日本語 | 確認日 |
 |---|---|---|---|---|
 | [ElevenLabs](/reviews/elevenlabs-review/) | Free:毎月10,000クレジット(商用ライセンスなし) | Starter 初月1ドル、以降月6ドル(月払い) | 音声:Eleven v4・v3・Multilingual v2・Flash v2.5が対応/画面:記事の確認範囲では記載なし | 2026年11月3日 |
-| [Murf AI](/reviews/murf-ai-review/) | Free:音声生成10分(ダウンロード・商用利用は不可) | Creator 月19ドル(年払い時・年228ドル) | 音声:対応言語の一覧に日本語あり | 2026年11月3日 |
+| [Murf AI](/reviews/elevenlabs-review/#murf-ai-との違い) | Free:音声生成10分(ダウンロード・商用利用は不可) | Creator 月19ドル(年払い時・年228ドル) | 音声:対応言語の一覧に日本語あり | 2026年11月3日 |
 | [Speechify](/reviews/speechify-review/) | 最大1.5倍速・機械的な音声10種類 | Premium 月29ドル(月払い)/年139ドル(年払い) | 音声:確認したページで日本語の名指しなし(開発者向けAPIの資料には日本語あり) | 2026年11月3日 |
 | [Krisp](/reviews/krisp-review/) | 7日間の無料お試し(その後も続けて使える無料プランの記載なし) | Core 月16ドル(月払い)/月8ドル(年払い時) | 文字起こし:対応言語の一覧に日本語は見当たらず | 2026年11月12日 |
 | [Suno](/reviews/ai-music-generation-comparison/) | Free:1日50クレジット(ダウンロードはお試しのみ・非商用) | Pro 月10ドル(月払い)/月8ドル(年払い時) | 日本語の歌詞の品質:記事の確認範囲では記載なし | 2026年11月3日 |

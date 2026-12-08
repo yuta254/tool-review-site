@@ -21,7 +21,7 @@ tags: ["Speechify", "text-to-speech", "読み上げ", "アクセシビリティ"
 
 ## Speechifyとは
 
-[Speechify](https://speechify.com/) は、ニュース記事や PDF、電子書籍などの文章を音声に変えて読み上げるテキスト読み上げアプリです。自分が読むはずだった文章を耳で聞くための道具で、動画のナレーションを作る [ElevenLabs](/reviews/elevenlabs-review/) や [Murf AI](/reviews/murf-ai-review/) とは目的が違います。公式サイトでは、創業者が読字障害(ディスレクシア)であることが紹介されています。
+[Speechify](https://speechify.com/) は、ニュース記事や PDF、電子書籍などの文章を音声に変えて読み上げるテキスト読み上げアプリです。自分が読むはずだった文章を耳で聞くための道具で、動画のナレーションを作る [ElevenLabs](/reviews/elevenlabs-review/) や [Murf AI](/reviews/elevenlabs-review/#murf-ai-との違い) とは目的が違います。公式サイトでは、創業者が読字障害(ディスレクシア)であることが紹介されています。
 
 ナレーション制作向けの「Studio」と開発者向けの API は、読み上げアプリとは別の料金ページで案内されています。この記事は読み上げアプリ(無料版と Premium)を扱います。
 
@@ -96,7 +96,7 @@ Premium を1人で使う場合の合計です。表示の金額のままで、�
 | Google Drive・Dropbox・OneDrive の資料を読み上げたい | Premium | 連携は Premium の機能 |
 | 1年以上使うと決めている | Premium の年払い | 1年で月払いより209ドル少ない |
 | 途中でやめるかもしれない | 無料版で確かめてから月払い | 使わなかった日数分の返金はない |
-| 動画のナレーションを作りたい | ナレーション向けのツール | 読み上げアプリとは別に、Studio は別の料金ページ。[ElevenLabs](/reviews/elevenlabs-review/)・[Murf AI](/reviews/murf-ai-review/)も候補 |
+| 動画のナレーションを作りたい | ナレーション向けのツール | 読み上げアプリとは別に、Studio は別の料金ページ。[ElevenLabs](/reviews/elevenlabs-review/)・[Murf AI](/reviews/elevenlabs-review/#murf-ai-との違い)も候補 |
 
 ## 公式の説明から分かる注意点
 

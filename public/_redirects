@@ -37,6 +37,22 @@
 /reviews/chatgpt-atlas-review/ /reviews/perplexity-comet-review/ 301
 /reviews/chatgpt-atlas-review /reviews/perplexity-comet-review/ 301
 
+# --- 記事の統合(2026-12-08・AdSense 2回目の不承認「有用性の低いコンテンツ」への対応) ---
+# GSC 90日で表示0回だった7月公開の単品記事5本を、同じ分野で検索に出ている記事へ統合(返金・税・データの扱いなど単品にしかない公式情報は統合先へ移した)
+# リサーチAI: Genspark・Consensus は比較記事に節があるため、そこへ
+/reviews/genspark-review/ /reviews/genspark-perplexity-notebooklm-difference/ 301
+/reviews/genspark-review /reviews/genspark-perplexity-notebooklm-difference/ 301
+/reviews/consensus-review/ /reviews/genspark-perplexity-notebooklm-difference/ 301
+/reviews/consensus-review /reviews/genspark-perplexity-notebooklm-difference/ 301
+# ライティング: QuillBot・Copy.ai は5種の比較表にすでに載っているため、比較記事へ
+/reviews/quillbot-review/ /reviews/ai-writing-proofreading-comparison/ 301
+/reviews/quillbot-review /reviews/ai-writing-proofreading-comparison/ 301
+/reviews/copy-ai-review/ /reviews/ai-writing-proofreading-comparison/ 301
+/reviews/copy-ai-review /reviews/ai-writing-proofreading-comparison/ 301
+# 音声合成: Murf AI は ElevenLabs の記事の「Murf AI との違い」の節へ
+/reviews/murf-ai-review/ /reviews/elevenlabs-review/ 301
+/reviews/murf-ai-review /reviews/elevenlabs-review/ 301
+
 # --- 無料ツールの削除(2026-11-22・監査 優先1-C)。AIと関係の薄い汎用ツール11本を一覧へ ---
 /tools/bmi-calculator/ /tools/ 301
 /tools/bmi-calculator /tools/ 301
