@@ -114,6 +114,12 @@ export const AFFILIATES = {
     imgHost: 'www13',
     text: 'MiriCanvas', // 素材ID 003(2026-11-10 提携・新規会員登録(無料プラン)100円)
   },
+  speak: {
+    name: 'AI英会話アプリ【スピーク】',
+    a8mat: '4BGERH+6KYJJM+5PZU+5YRHE',
+    imgHost: 'www11',
+    text: '【スピーク】', // 素材ID 002(2026-12-03 提携・新規無料トライアル申込5000円。表記は「スピーク」か「スピーク(Speak)」、広告表記必須=広告主ガイドライン)
+  },
 } as const satisfies Record<string, Affiliate>;
 
 export type AffiliateKey = keyof typeof AFFILIATES;
