@@ -1,0 +1,267 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+// 2026-12-18 作成。料率はすべて公式で確認(確認日 2026-12-18)。
+// 協会けんぽ 令和8年度 都道府県単位保険料率(3月分〜): https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html
+// 等級表・端数処理・賞与の上限・任意継続の上限: 東京支部の保険料額表 https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf
+// 雇用保険料率(令和8年4月〜令和9年3月): 山梨労働局 https://jsite.mhlw.go.jp/yamanashi-roudoukyoku/koyouhoken_R8.html
+// 料率は「1万分の1」単位の整数で持つ(9.85% → 985)。浮動小数の誤差を避けるため。
+const prefs: [string, number][] = [
+  ['北海道', 1028], ['青森県', 985], ['岩手県', 951], ['宮城県', 1010], ['秋田県', 1001], ['山形県', 975], ['福島県', 950],
+  ['茨城県', 952], ['栃木県', 982], ['群馬県', 968], ['埼玉県', 967], ['千葉県', 973], ['東京都', 985], ['神奈川県', 992],
+  ['新潟県', 921], ['富山県', 959], ['石川県', 970], ['福井県', 971], ['山梨県', 955], ['長野県', 963], ['岐阜県', 980],
+  ['静岡県', 961], ['愛知県', 993], ['三重県', 977], ['滋賀県', 988], ['京都府', 989], ['大阪府', 1013], ['兵庫県', 1012],
+  ['奈良県', 991], ['和歌山県', 1006], ['鳥取県', 986], ['島根県', 994], ['岡山県', 1005], ['広島県', 978], ['山口県', 1015],
+  ['徳島県', 1024], ['香川県', 1002], ['愛媛県', 998], ['高知県', 1005], ['福岡県', 1011], ['佐賀県', 1055], ['長崎県', 1006],
+  ['熊本県', 1008], ['大分県', 1008], ['宮崎県', 977], ['鹿児島県', 1013], ['沖縄県', 944],
+];
+const pct = (bp: number) => (bp / 100).toFixed(2) + '%';
+---
+<BaseLayout
+  title="社会保険料の計算ツール【2026年度】支援金・任意継続も"
+  description="月給と都道府県・年齢から、協会けんぽの健康保険・介護保険・子ども・子育て支援金・厚生年金・雇用保険の本人負担と会社負担を計算します。令和8年度の料率(2026年12月18日確認)。退職後の任意継続の保険料も出せます。"
+>
+  <h1>社会保険料の計算ツール(2026年度・協会けんぽ)</h1>
+  <p>
+    月給(報酬月額)と都道府県・年齢を入れると、給与から引かれる<strong>健康保険・介護保険・子ども・子育て支援金・厚生年金・雇用保険</strong>の金額と、会社が負担する分を計算します。
+    2026年4月分から始まった<strong>子ども・子育て支援金</strong>と、退職後に<strong>任意継続</strong>した場合の保険料も出せます。
+    料率は協会けんぽ・労働局の公式の発表で確かめた令和8年度の値です(2026年12月18日確認)。入力した値はどこにも送信されません。
+  </p>
+
+  <h2>1. 毎月の給与から引かれる額</h2>
+  <div class="card">
+    <p>
+      月給(報酬月額) <input type="number" id="wage" value="300000" min="0" step="1000" style="width:9rem;" /> 円
+      <br /><small>基本給に、残業代・通勤手当・各種手当を足した額(税や保険料を引く前)。</small>
+    </p>
+    <p>
+      都道府県(勤め先の協会けんぽの支部)
+      <select id="pref">
+        {prefs.map(([name, bp]) => (
+          <option value={String(bp)} selected={name === '東京都'}>{name}({pct(bp)})</option>
+        ))}
+      </select>
+    </p>
+    <p>
+      年齢
+      <select id="age">
+        <option value="u40">40歳未満</option>
+        <option value="40to64">40〜64歳(介護保険あり)</option>
+        <option value="65to69">65〜69歳</option>
+        <option value="70up">70歳以上(厚生年金なし)</option>
+      </select>
+    </p>
+    <p>
+      賞与(1回分・任意) <input type="number" id="bonus" value="0" min="0" step="10000" style="width:9rem;" /> 円
+    </p>
+    <div id="out">-</div>
+  </div>
+
+  <h2>2. 退職後に任意継続した場合の保険料</h2>
+  <div class="card">
+    <p>上の月給・都道府県・年齢で計算します。任意継続は会社の負担がなくなり、<strong>全額を自分で払います</strong>。</p>
+    <div id="outNinni">-</div>
+  </div>
+
+  <section class="tool-about">
+    <h2>このツールで分かること</h2>
+    <p>会社員の給与からは毎月、健康保険・厚生年金・雇用保険などの保険料が引かれます。このツールは、協会けんぽ(全国健康保険協会)に加入している人について、次の金額を出します。</p>
+    <ul>
+      <li>標準報酬月額(保険料の計算のもとになる額)と、健康保険・厚生年金それぞれの等級</li>
+      <li>本人の負担: 健康保険(40〜64歳は介護保険を含む)・子ども・子育て支援金・厚生年金・雇用保険と、その合計</li>
+      <li>会社の負担の目安: 上の各保険料の会社の分に、雇用保険の会社の分と子ども・子育て拠出金を足した額</li>
+      <li>賞与1回にかかる保険料(入れた場合)</li>
+      <li>退職後に任意継続した場合の、毎月の健康保険料(子ども・子育て支援金と介護保険を含む)</li>
+    </ul>
+    <p>所得税・住民税は計算に入れていません。「手取り」は、このツールの合計からさらに税が引かれた額になります。</p>
+
+    <h2>2026年度の料率(令和8年度)</h2>
+    <table>
+      <thead><tr><th>保険</th><th>料率(全体)</th><th>本人の負担</th><th>いつから</th></tr></thead>
+      <tbody>
+        <tr><td>健康保険(協会けんぽ)</td><td>都道府県ごと 9.21〜10.55%</td><td>半分</td><td>2026年3月分(4月納付分)から</td></tr>
+        <tr><td>介護保険(40〜64歳のみ)</td><td>1.62%(全国一律)</td><td>半分</td><td>2026年3月分から</td></tr>
+        <tr><td>子ども・子育て支援金</td><td>0.23%(全国一律)</td><td>半分(0.115%)</td><td>2026年4月分(5月納付分)から</td></tr>
+        <tr><td>厚生年金</td><td>18.3%</td><td>半分(9.15%)</td><td>2017年9月分から変わらず</td></tr>
+        <tr><td>雇用保険(一般の事業)</td><td>13.5/1000</td><td>5/1000(会社は8.5/1000)</td><td>2026年4月1日〜2027年3月31日</td></tr>
+        <tr><td>子ども・子育て拠出金</td><td>0.36%</td><td>なし(会社だけが負担)</td><td>2020年4月分から</td></tr>
+      </tbody>
+    </table>
+    <p>健康保険の全国平均は9.9%で、前の年度より0.1ポイント下がりました。介護保険は1.59%から1.62%に上がり、雇用保険の本人の負担は5.5/1000から5/1000に下がりました。農林水産・清酒製造と建設の事業は、雇用保険の料率が違います(本人6/1000)。このツールは一般の事業の料率で計算します。</p>
+
+    <h3>都道府県ごとの健康保険料率(令和8年度)</h3>
+    <table>
+      <thead><tr><th>都道府県</th><th>料率</th><th>都道府県</th><th>料率</th><th>都道府県</th><th>料率</th></tr></thead>
+      <tbody>
+        {Array.from({ length: Math.ceil(prefs.length / 3) }, (_, i) => (
+          <tr>
+            {[0, 1, 2].map((c) => {
+              const p = prefs[i + c * Math.ceil(prefs.length / 3)];
+              return p ? [<td>{p[0]}</td>, <td>{pct(p[1])}</td>] : [<td></td>, <td></td>];
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+    <p>最も低いのは新潟県の9.21%、最も高いのは佐賀県の10.55%です。同じ月給30万円でも、本人の健康保険料は月に約2,000円違います(新潟県13,815円、佐賀県15,825円)。勤め先の事業所がある都道府県の料率が使われます(住んでいる所ではありません)。</p>
+
+    <h2>計算のしかた</h2>
+    <ol>
+      <li><strong>標準報酬月額を決める。</strong> 月給を等級表に当てはめ、区切りのよい「標準報酬月額」に置き換えます。たとえば月給29万〜31万円未満は30万円です。健康保険は58,000円〜1,390,000円の50等級、厚生年金は88,000円〜650,000円の32等級です</li>
+      <li><strong>料率を掛ける。</strong> 標準報酬月額 × 料率 が保険料の全額で、本人と会社が半分ずつ負担します(労使折半)。健康保険は介護保険と合わせて、子ども・子育て支援金は別に計算します</li>
+      <li><strong>端数を処理する。</strong> 給与から引く本人の分に1円未満の端数があるときは、<strong>50銭以下を切り捨て、50銭を超えたら切り上げ</strong>ます。このツールはこの決まりで計算します</li>
+      <li><strong>雇用保険は実際の給与で計算する。</strong> 標準報酬月額ではなく、その月の給与の額(通勤手当を含む)× 5/1000 です</li>
+    </ol>
+    <p>賞与は、1,000円未満を切り捨てた額(標準賞与額)に料率を掛けます。標準賞与額の上限は、健康保険・介護保険・子ども・子育て支援金が年度の累計で573万円、厚生年金が1か月150万円です。このツールは1回分を計算するため、年度の累計は見ていません。</p>
+
+    <h2>入力の例と結果の読み方</h2>
+    <h3>例1: 東京都・30歳・月給30万円(最初に入っている値)</h3>
+    <p>標準報酬月額は30万円(健康保険22等級・厚生年金19等級)です。本人の負担は、健康保険 300,000 × 9.85% ÷ 2 = <strong>14,775円</strong>、子ども・子育て支援金 300,000 × 0.23% ÷ 2 = <strong>345円</strong>、厚生年金 300,000 × 18.3% ÷ 2 = <strong>27,450円</strong>、雇用保険 300,000 × 5/1000 = <strong>1,500円</strong>で、合計<strong>44,070円</strong>です。月給の約14.7%にあたります。</p>
+    <p>読み方: 子ども・子育て支援金は月345円で、ほかの保険料に比べると小さい額です。一番大きいのは厚生年金で、合計の6割ほどを占めます。</p>
+    <h3>例2: 同じ条件で45歳の場合</h3>
+    <p>介護保険が加わり、健康保険(介護保険を含む)は 300,000 × 11.47% ÷ 2 = <strong>17,205円</strong>になります。合計は<strong>46,500円</strong>で、40歳未満より月2,430円多くなります。</p>
+    <h3>例3: 東京都・30歳・月給30万円の人が退職して任意継続する</h3>
+    <p>任意継続の標準報酬月額は、退職したときの標準報酬月額(30万円)と、令和8年度の上限の32万円のうち少ない方の30万円です。会社の負担がなくなるので、300,000 ×(9.85% + 0.23%)= <strong>30,240円</strong>を毎月自分で払います。在職中の本人の健康保険と支援金(15,120円)のちょうど2倍です。</p>
+    <p>読み方: 月給が32万円を超えていた人は、上限の32万円で計算されるため、在職中の本人負担の2倍より安くなります。国民健康保険とどちらが安いかは、住んでいる市区町村の国民健康保険料と比べて決めます。</p>
+
+    <h2>当てはまらない場合・計算の限界</h2>
+    <ul>
+      <li><strong>健康保険組合・共済組合の人。</strong> 大企業の健康保険組合や公務員の共済組合は、料率が組合ごとに違います。厚生年金と雇用保険の額はこのツールと同じですが、健康保険の額は加入している組合の料率で計算し直してください</li>
+      <li><strong>標準報酬月額は毎月の給与で変わらない。</strong> 実際の標準報酬月額は、原則として4〜6月の給与の平均で決まり(定時決定)、その年の9月から1年使われます。給与が大きく変わったときは随時改定があります。このツールは入れた月給をそのまま当てはめた目安です</li>
+      <li><strong>端数の処理。</strong> 本人が会社へ現金で払う場合は、50銭未満を切り捨て・50銭以上を切り上げます。会社と本人の間で特約がある場合も、それに従います。そのため実際の天引きと1円ずれることがあります</li>
+      <li><strong>厚生年金基金に入っている人。</strong> 厚生年金の料率から、基金ごとの免除保険料率(2.4〜5.0%)が引かれます</li>
+      <li><strong>雇用保険の対象外の人。</strong> 週20時間未満の働き方や会社の役員など、雇用保険に入っていない場合は、その分を除いて見てください</li>
+      <li><strong>保険料調整制度。</strong> 2026年10月分から、新たに社会保険に入る短時間労働者の保険料を会社が一時的に肩代わりできる制度が始まりました。これを使っている会社では本人の負担が下がります</li>
+      <li><strong>税は入っていません。</strong> 所得税・住民税は計算していません</li>
+    </ul>
+
+    <h2>出典と確認日</h2>
+    <table>
+      <thead><tr><th>内容</th><th>確かめた公式ページ</th><th>確認日</th></tr></thead>
+      <tbody>
+        <tr><td>都道府県ごとの健康保険料率・介護保険料率・子ども・子育て支援金率</td><td><a href="https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/rate_prefectures/r08/index.html" rel="noopener">協会けんぽ 令和8年度の保険料率</a></td><td>2026-12-18</td></tr>
+        <tr><td>等級表・端数の処理・賞与の上限・任意継続の上限(32万円)</td><td><a href="https://www.kyoukaikenpo.or.jp/assets/R8_13tokyo.pdf" rel="noopener">協会けんぽ 東京支部の保険料額表(令和8年3月分から)</a></td><td>2026-12-18</td></tr>
+        <tr><td>雇用保険料率</td><td><a href="https://jsite.mhlw.go.jp/yamanashi-roudoukyoku/koyouhoken_R8.html" rel="noopener">山梨労働局 令和8年度 雇用保険料率のご案内</a></td><td>2026-12-18</td></tr>
+      </tbody>
+    </table>
+    <p>例1・例2の金額は、東京支部の保険料額表の30万円の行(健康保険の折半額14,775.0円、介護保険を含む17,205.0円、支援金の全額690.0円、厚生年金の折半額27,450.00円)と一致することを確かめています。</p>
+
+    <h2>よくある質問</h2>
+    <h3>子ども・子育て支援金はいくら引かれますか?</h3>
+    <p>協会けんぽでは、標準報酬月額 × 0.23% の半分が本人の負担です。月給30万円(標準報酬月額30万円)なら月345円、50万円なら575円です。2026年4月分(5月の給与で引かれる分)から始まりました。任意継続の人は全額を自分で払い、4月分(4月納付分)から始まっています。</p>
+    <h3>社会保険料は月給の何%くらいですか?</h3>
+    <p>40歳未満で協会けんぽの人なら、健康保険・支援金・厚生年金・雇用保険を合わせて、標準報酬月額のおよそ14.4〜15.0%です(都道府県の料率による。東京都は14.7%)。40〜64歳は介護保険の0.81%が加わり、約15.2〜15.9%です。標準報酬月額と実際の月給がずれる分、月給に対する割合は少し上下します。</p>
+    <h3>会社はいくら負担していますか?</h3>
+    <p>健康保険・介護保険・支援金・厚生年金は本人と同じ額を会社も払い、さらに雇用保険の会社の分(8.5/1000)と子ども・子育て拠出金(厚生年金の標準報酬月額 × 0.36%)を払います。月給30万円・40歳未満・東京都なら、会社の負担は約46,200円です(健康保険14,775円・支援金345円・厚生年金27,450円・雇用保険2,550円・拠出金1,080円)。</p>
+    <h3>任意継続と国民健康保険はどちらが安いですか?</h3>
+    <p>人によって違います。任意継続はこのツールの「2」で出る額で、国民健康保険は前の年の所得と住んでいる市区町村で決まります。市区町村の窓口やホームページで国民健康保険料の見込みを出してもらい、比べてください。任意継続は、資格を失った日(退職日の翌日)から20日以内に申し出る必要があります。</p>
+  </section>
+
+  <p><a href="/tools/">&larr; 無料ツール一覧</a></p>
+
+  <script>
+    // 料率は 1万分の1 単位の整数(9.85% → 985)。
+    const PENSION = 1830, KAIGO = 162, SHIEN = 23, KYOSHUTSU = 36;
+    const EMP_WORKER = 5, EMP_EMPLOYER = 8.5; // 1000分の
+    const NINNI_CAP = 320000;
+    // 健康保険の等級表: [報酬月額の下限, 標準報酬月額]
+    const GRADES: [number, number][] = [
+      [0, 58000], [63000, 68000], [73000, 78000], [83000, 88000], [93000, 98000], [101000, 104000], [107000, 110000],
+      [114000, 118000], [122000, 126000], [130000, 134000], [138000, 142000], [146000, 150000], [155000, 160000],
+      [165000, 170000], [175000, 180000], [185000, 190000], [195000, 200000], [210000, 220000], [230000, 240000],
+      [250000, 260000], [270000, 280000], [290000, 300000], [310000, 320000], [330000, 340000], [350000, 360000],
+      [370000, 380000], [395000, 410000], [425000, 440000], [455000, 470000], [485000, 500000], [515000, 530000],
+      [545000, 560000], [575000, 590000], [605000, 620000], [635000, 650000], [665000, 680000], [695000, 710000],
+      [730000, 750000], [770000, 790000], [810000, 830000], [855000, 880000], [905000, 930000], [955000, 980000],
+      [1005000, 1030000], [1055000, 1090000], [1115000, 1150000], [1175000, 1210000], [1235000, 1270000],
+      [1295000, 1330000], [1355000, 1390000],
+    ];
+    const $ = (id: string) => document.getElementById(id)!;
+    const wageEl = $('wage') as HTMLInputElement;
+    const prefEl = $('pref') as HTMLSelectElement;
+    const ageEl = $('age') as HTMLSelectElement;
+    const bonusEl = $('bonus') as HTMLInputElement;
+
+    function healthGrade(w: number) {
+      let g = 0;
+      for (let i = 0; i < GRADES.length; i++) if (w >= GRADES[i][0]) g = i;
+      return { grade: g + 1, std: GRADES[g][1] };
+    }
+    function pensionStd(healthStd: number) {
+      return Math.min(650000, Math.max(88000, healthStd));
+    }
+    // 全額(base × bp / 10000 円)の半分を、50銭以下切り捨て・50銭超切り上げで円にする。
+    // base × bp / 100 は「銭」単位の全額 = 「半銭」単位の半分の額。
+    function half(base: number, bp: number) {
+      const h = Math.round(base * bp / 100); // 半銭単位(baseは千円単位なので整数)
+      const yen = Math.floor(h / 200);
+      return h - yen * 200 > 100 ? yen + 1 : yen;
+    }
+    // 雇用保険の本人分: 賃金 × 5/1000 を同じ決まりで丸める。
+    function empWorker(w: number) {
+      const sen = w * EMP_WORKER / 10; // 銭
+      const yen = Math.floor(sen / 100);
+      return sen - yen * 100 > 50 ? yen + 1 : yen;
+    }
+    const yen = (n: number) => Math.round(n).toLocaleString() + '円';
+
+    function calc() {
+      const w = Math.max(0, Math.floor(Number(wageEl.value || 0)));
+      const prefBp = Number(prefEl.value);
+      const age = ageEl.value;
+      const bonus = Math.max(0, Math.floor(Number(bonusEl.value || 0)));
+      const out = $('out');
+      const outN = $('outNinni');
+      if (w <= 0) {
+        out.textContent = '月給を入力してください。';
+        outN.textContent = '-';
+        return;
+      }
+      const kaigo = age === '40to64';
+      const healthBp = prefBp + (kaigo ? KAIGO : 0);
+      const pen = age === '70up' ? 0 : 1; // 70歳以上は厚生年金に加入しない
+      const hg = healthGrade(w);
+      const pStd = pensionStd(hg.std);
+      const pGrade = Math.min(32, Math.max(1, hg.grade - 3));
+
+      const h = half(hg.std, healthBp);
+      const s = half(hg.std, SHIEN);
+      const p = pen ? half(pStd, PENSION) : 0;
+      const e = empWorker(w);
+      const total = h + s + p + e;
+
+      const hFull = hg.std * healthBp / 10000, sFull = hg.std * SHIEN / 10000, pFull = pen ? pStd * PENSION / 10000 : 0;
+      const company = (hFull - h) + (sFull - s) + (pFull - p) + w * EMP_EMPLOYER / 1000 + (pen ? pStd * KYOSHUTSU / 10000 : 0);
+
+      let html = `<p>標準報酬月額 <strong>${hg.std.toLocaleString()}円</strong>(健康保険 ${hg.grade}等級・厚生年金 ${pGrade}等級${pStd !== hg.std ? `、厚生年金の標準報酬月額は ${pStd.toLocaleString()}円` : ''})</p>`;
+      html += '<table><thead><tr><th>本人の負担(毎月)</th><th>金額</th></tr></thead><tbody>';
+      html += `<tr><td>健康保険${kaigo ? '(介護保険を含む)' : ''}</td><td>${yen(h)}</td></tr>`;
+      html += `<tr><td>子ども・子育て支援金</td><td>${yen(s)}</td></tr>`;
+      html += `<tr><td>厚生年金</td><td>${yen(p)}</td></tr>`;
+      html += `<tr><td>雇用保険</td><td>${yen(e)}</td></tr>`;
+      html += `<tr><td><strong>合計</strong></td><td><strong>${yen(total)}</strong>(月給の ${(total / w * 100).toFixed(1)}%)</td></tr>`;
+      html += '</tbody></table>';
+      html += `<p>1年(12か月)では <strong>${yen(total * 12)}</strong>。会社の負担の目安は毎月 約${yen(company)}(雇用保険の会社の分と子ども・子育て拠出金を含む)。</p>`;
+
+      if (bonus > 0) {
+        const bStd = Math.floor(bonus / 1000) * 1000;
+        const bh = Math.min(bStd, 5730000), bp = Math.min(bStd, 1500000);
+        const bTotal = half(bh, healthBp) + half(bh, SHIEN) + (pen ? half(bp, PENSION) : 0) + empWorker(bonus);
+        html += `<p>賞与 ${bonus.toLocaleString()}円から引かれる保険料: <strong>${yen(bTotal)}</strong>(健康保険 ${yen(half(bh, healthBp))}・支援金 ${yen(half(bh, SHIEN))}・厚生年金 ${yen(pen ? half(bp, PENSION) : 0)}・雇用保険 ${yen(empWorker(bonus))})</p>`;
+      }
+      if (age === '65to69' || age === '70up') {
+        html += '<p><small>65歳以上の介護保険料は給与から引かれず、市区町村に払います(多くは年金から天引き)。</small></p>';
+      }
+      out.innerHTML = html;
+
+      const nStd = Math.min(hg.std, NINNI_CAP);
+      const nBp = prefBp + SHIEN + (kaigo ? KAIGO : 0);
+      const n = Math.floor(nStd * nBp / 10000);
+      outN.innerHTML = `<p>任意継続の標準報酬月額 ${nStd.toLocaleString()}円${hg.std > NINNI_CAP ? '(上限の32万円)' : ''} × ${(nBp / 100).toFixed(2)}% = 毎月 <strong>約${yen(n)}</strong>(健康保険${kaigo ? '・介護保険' : ''}・子ども・子育て支援金の全額。1年で約${yen(n * 12)})</p>`;
+    }
+
+    [wageEl, bonusEl].forEach((el) => el.addEventListener('input', calc));
+    [prefEl, ageEl].forEach((el) => el.addEventListener('change', calc));
+    calc();
+  </script>
+</BaseLayout>
