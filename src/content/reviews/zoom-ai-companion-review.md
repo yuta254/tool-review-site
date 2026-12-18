@@ -1,6 +1,6 @@
 ---
 title: "Zoom AI Companionはバレる?相手への表示・ボットが参加できない理由・ZoomMateと料金"
-seoTitle: "Zoom AI Companionはバレる?相手への表示とボットが入れない理由"
+seoTitle: "Zoom AI Companionはバレる?相手に出る表示"
 description: "Zoom AI(旧AI Companion)の要約や文字起こしは、Zoom会議では参加者の画面にアイコンやバナーが出るため相手に分かります。「自動化ボットは参加できません」と出る理由と料金も公式情報で整理(2026年11月27日確認)。"
 pubDate: 2026-07-02
 updatedDate: 2026-11-27
