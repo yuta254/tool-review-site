@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" font-family="'Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif" role="img" aria-labelledby="t d">
+<title id="t">定期作業が止まった4回の時間</title>
+<desc id="d">10月4日から14日が約248時間、10月15日から20日が約110時間、11月11日から12日が約26時間、12月10日から12日が約54時間。</desc>
+<rect width="760" height="330" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="759" height="329" fill="none" stroke="#e5e7eb" rx="6"/>
+<text x="24" y="38" font-size="19" fill="#111827" text-anchor="start" font-weight="bold">定期作業が止まった4回の時間</text>
+<text x="24" y="60" font-size="13" fill="#4b5563" text-anchor="start">合計 約438時間。最初の1回は電源を切ったため、残り3回は更新の再起動の後のサインイン待ち</text>
+<text x="150" y="109" font-size="14" fill="#111827" text-anchor="end">10/4〜10/14</text>
+<rect x="162" y="88" width="470.0" height="30" rx="3" fill="#64748b"/>
+<text x="640.0" y="109" font-size="14" fill="#111827" text-anchor="start" font-weight="bold">約248時間</text>
+<text x="150" y="157" font-size="14" fill="#111827" text-anchor="end">10/15〜10/20</text>
+<rect x="162" y="136" width="208.5" height="30" rx="3" fill="#1d4ed8"/>
+<text x="378.5104669887279" y="157" font-size="14" fill="#111827" text-anchor="start" font-weight="bold">約110時間</text>
+<text x="150" y="205" font-size="14" fill="#111827" text-anchor="end">11/11〜11/12</text>
+<rect x="162" y="184" width="48.4" height="30" rx="3" fill="#1d4ed8"/>
+<text x="218.4380032206119" y="205" font-size="14" fill="#111827" text-anchor="start" font-weight="bold">約26時間</text>
+<text x="150" y="253" font-size="14" fill="#111827" text-anchor="end">12/10〜12/12</text>
+<rect x="162" y="232" width="101.6" height="30" rx="3" fill="#1d4ed8"/>
+<text x="271.6062801932367" y="253" font-size="14" fill="#111827" text-anchor="start" font-weight="bold">約54時間</text>
+<rect x="162" y="292" width="14" height="14" rx="2" fill="#64748b"/>
+<text x="182" y="304" font-size="13" fill="#374151" text-anchor="start">電源を切った</text>
+<rect x="292" y="292" width="14" height="14" rx="2" fill="#1d4ed8"/>
+<text x="312" y="304" font-size="13" fill="#374151" text-anchor="start">更新の再起動の後、サインイン画面で待っていた</text>
+</svg>

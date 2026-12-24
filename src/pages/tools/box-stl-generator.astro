@@ -1,0 +1,159 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+// 2026-12-24 作成。メッシュの計算は src/lib/boxStl.ts。寸法を変えた205通りで、すき間・部品の数・体積・外形を検査した(4通りは作れない寸法として断る)。
+---
+<BaseLayout
+  title="仕切り箱のSTL作成ツール【3Dプリント用・無料】"
+  description="引き出しやケースの内寸と区画の数を入れると、ぴったりの仕切り箱の3Dプリント用データ(STL)をブラウザの中で作ってダウンロードできます。壁と底の厚み・すき間も指定可。登録不要、入力した寸法はどこにも送信しません。"
+>
+  <h1>仕切り箱のSTL作成ツール(3Dプリント用)</h1>
+  <p>
+    引き出しや収納ケースの<strong>内側の寸法</strong>と、<strong>区画の数</strong>を入れると、その場所に収まる仕切り箱の3Dプリント用データ(STL)を作ります。
+    1区画にして上下を返せば、深すぎるケースの<strong>かさ上げ台</strong>にもなります。計算はブラウザの中だけで行い、寸法はどこにも送信しません。
+  </p>
+
+  <div class="card">
+    <p>
+      入れる場所の内寸: 幅 <input type="number" id="w" value="150" min="1" step="0.1" style="width:6rem;" /> mm ×
+      奥行 <input type="number" id="d" value="100" min="1" step="0.1" style="width:6rem;" /> mm
+    </p>
+    <p>箱の高さ <input type="number" id="h" value="40" min="1" step="0.1" style="width:6rem;" /> mm</p>
+    <p>
+      区画の数: 横 <input type="number" id="cols" value="3" min="1" max="12" step="1" style="width:4rem;" /> ×
+      奥行 <input type="number" id="rows" value="2" min="1" max="12" step="1" style="width:4rem;" />
+    </p>
+    <p>
+      すき間(幅と奥行から引く量) <input type="number" id="gap" value="1" min="0" step="0.1" style="width:5rem;" /> mm
+      <br /><small>内寸ちょうどに作ると入らないことがあるため、箱を小さくする量です。1mmなら左右0.5mmずつ空きます。</small>
+    </p>
+    <p>
+      壁と仕切りの厚み <input type="number" id="wall" value="2" min="0.4" step="0.1" style="width:5rem;" /> mm /
+      底の厚み <input type="number" id="bottom" value="2" min="0.2" step="0.1" style="width:5rem;" /> mm
+    </p>
+    <div id="view" style="max-width:480px;"></div>
+    <div id="out" aria-live="polite"></div>
+    <p><button id="dl" type="button" style="padding:0.6rem 1.2rem; font-size:1rem; cursor:pointer;">STLをダウンロード</button></p>
+  </div>
+
+  <section class="tool-about">
+    <h2>使い方</h2>
+    <ol>
+      <li>引き出しやケースの内側の幅と奥行を、いちばん狭い所で測って入れます。底に丸みのあるケースは、丸みにかからない寸法にします</li>
+      <li>箱の高さと、横・奥行の区画の数を入れます。図と、1区画の内寸が出ます</li>
+      <li>「STLをダウンロード」を押し、できたファイルを3Dプリンターのスライサー(印刷用の変換ソフト)で開きます</li>
+      <li>スライサーで寸法の表示を見て、入れた数字と合っているかを確かめてから印刷します。STLには単位の情報が無いため、ミリとして読み込みます</li>
+    </ol>
+    <p>箱は上が開いた形で、底が平らです。宙に浮いた面が無いので、支えの材料(サポート材)を付けない向きのまま置けます。</p>
+
+    <h2>計算のしかた</h2>
+    <ul>
+      <li>箱の外形 = 内寸 − すき間</li>
+      <li>1区画の幅 =(箱の幅 − 壁の厚み ×(区画の数 + 1))÷ 区画の数。奥行も同じです</li>
+      <li>区画の深さ = 箱の高さ − 底の厚み</li>
+      <li>材料の体積 = 箱全体の体積 − 区画の体積の合計。重さは、PLA(よく使われる樹脂)の密度を1立方cmあたり約1.24gとして、中まで詰めた場合の目安です</li>
+    </ul>
+    <h3>計算の例(最初に入っている値)</h3>
+    <p>内寸150×100mm・高さ40mm・3×2区画・すき間1mm・壁2mm・底2mmなら、箱の外形は149×99×40mmです。1区画の幅は(149 − 2×4)÷ 3 = <strong>47.0mm</strong>、奥行は(99 − 2×3)÷ 2 = <strong>46.5mm</strong>、深さは<strong>38mm</strong>。材料は 590.0 − 498.3 = <strong>約91.7立方cm</strong>で、重さの目安は約114gです。</p>
+
+    <h2>公開の前に確かめたこと</h2>
+    <p>このツールは、2026年12月24日に生成AI(Claude Code)で作りました。公開の前に、寸法・厚み・区画の数を変えた205通りの入力を機械で検査しています。</p>
+    <ul>
+      <li>201通りはSTLを作り、面にすき間が無いこと、全体が1つの立体につながっていること、外形の寸法が入力と合うこと、体積が計算と合うこと、床から浮いた下向きの面が無いことを確かめました</li>
+      <li>残りの4通りは、1区画の内側が1mm未満になる寸法で、理由を出して作らないことを確かめました</li>
+      <li><strong>実際に印刷しての確認はしていません。</strong> 強さ、はまり具合、反りは、材料とプリンターで変わります</li>
+    </ul>
+    <p>検査の考え方と、以前にAIで作ったデータで見つかった誤りは <a href="/reviews/ai-3d-print-stl-data/">AIで3Dプリント用のSTLデータを作る手順</a> に書いています。</p>
+
+    <h2>当てはまらない場合・限界</h2>
+    <ul>
+      <li><strong>プリンターの大きさ。</strong> 印刷できる範囲はプリンターごとに違います。たとえば造形範囲が180×180mmの機種では、180mmに近い箱は、反り防止の縁(ブリム)を付けると収まらないことがあります</li>
+      <li><strong>薄い壁。</strong> 壁の厚みがノズルの太さより薄いと、スライサーで壁が消えることがあります。0.4mmノズルなら、0.8mm以上から考えるのが無難です</li>
+      <li><strong>角は直角です。</strong> 角の丸み、ふた、取っ手、ラベルの枠は付きません</li>
+      <li><strong>食品に直接触れる用途や、力のかかる用途は想定していません。</strong></li>
+    </ul>
+
+    <h2>よくある質問</h2>
+    <h3>作ったデータは売り物に使えますか?</h3>
+    <p>自由に使えます。印刷した物の販売も、データの改変もかまいません。ただし、強さや安全は使う方で確かめてください。</p>
+    <h3>内寸ちょうどにしたいときは?</h3>
+    <p>すき間を0にすると、内寸と同じ外形になります。樹脂は印刷の後に少し縮んだり、最初の層が外に広がったりするので、小さい高さで試し刷りしてから全体を印刷すると無駄が減ります。</p>
+    <h3>区画の大きさを1つずつ変えられますか?</h3>
+    <p>このツールではできません。区画はすべて同じ大きさです。大きさを混ぜたいときは、小さい箱を何個か作って並べる方法があります。</p>
+  </section>
+
+  <p><a href="/tools/">&larr; 無料ツール一覧</a></p>
+
+  <script>
+    import { buildBox, checkSpec, toBinaryStl, type BoxSpec, type Tri } from '../../lib/boxStl';
+
+    const $ = (id: string) => document.getElementById(id) as HTMLInputElement;
+    const ids = ['w', 'd', 'h', 'cols', 'rows', 'gap', 'wall', 'bottom'];
+    const out = document.getElementById('out')!;
+    const view = document.getElementById('view')!;
+    const dl = document.getElementById('dl') as HTMLButtonElement;
+    const PLA = 1.24;
+
+    function read(): BoxSpec | string {
+      const v = Object.fromEntries(ids.map((id) => [id, $(id).value.trim() === '' ? NaN : Number($(id).value)]));
+      if (!(v.gap >= 0)) return 'すき間は0以上の数字を入れてください。';
+      const spec: BoxSpec = {
+        width: v.w - v.gap, depth: v.d - v.gap, height: v.h,
+        wall: v.wall, bottom: v.bottom, cols: v.cols, rows: v.rows,
+      };
+      return checkSpec(spec) ?? spec;
+    }
+
+    // 斜め上から見た図。奥の面から順に塗る。
+    function draw(tris: Tri[]): string {
+      const c = Math.cos(Math.PI / 6), s = Math.sin(Math.PI / 6);
+      const proj = (p: number[]) => [(p[0] - p[1] * 0.6) * c, -(p[0] + p[1] * 0.6) * s * 0.55 - p[2]];
+      const faces: { d: number; pts: number[][]; k: number }[] = [];
+      for (let i = 0; i < tris.length; i += 2) {
+        const [p, q, r] = tris[i];
+        const t = tris[i + 1][2];
+        const pts = [p, q, r, t].map(proj);
+        const area = (pts[1][0] - pts[0][0]) * (pts[2][1] - pts[0][1]) - (pts[2][0] - pts[0][0]) * (pts[1][1] - pts[0][1]);
+        if (area >= 0) continue;
+        const nz = (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0]);
+        const depth = -(p[0] + q[0] + r[0] + t[0]) - (p[1] + q[1] + r[1] + t[1]) + (p[2] + q[2] + r[2] + t[2]) * 0.01;
+        faces.push({ d: depth, pts, k: nz > 1e-6 ? 2 : Math.abs(p[1] - q[1]) < 1e-6 && Math.abs(q[1] - r[1]) < 1e-6 ? 1 : 0 });
+      }
+      faces.sort((a, b) => a.d - b.d);
+      const all = faces.flatMap((f) => f.pts);
+      const xs = all.map((p) => p[0]), ys = all.map((p) => p[1]);
+      const x0 = Math.min(...xs), y0 = Math.min(...ys);
+      const w = Math.max(...xs) - x0, h = Math.max(...ys) - y0, m = w * 0.02;
+      const col = ['#93b4f5', '#5d8bea', '#dbe6fd'];
+      const body = faces.map((f) => `<polygon points="${f.pts.map((p) => p.map((n) => n.toFixed(2)).join(',')).join(' ')}" fill="${col[f.k]}" stroke="${col[f.k]}" stroke-width="${(w / 900).toFixed(3)}"/>`).join('');
+      return `<svg viewBox="${(x0 - m).toFixed(2)} ${(y0 - m).toFixed(2)} ${(w + 2 * m).toFixed(2)} ${(h + 2 * m).toFixed(2)}" style="width:100%;height:auto;max-height:320px;" role="img" aria-label="仕切り箱を斜め上から見た図">${body}</svg>`;
+    }
+
+    const f1 = (n: number) => n.toLocaleString('ja-JP', { maximumFractionDigits: 1 });
+    function update() {
+      const s = read();
+      if (typeof s === 'string') {
+        out.textContent = s;
+        view.innerHTML = '';
+        dl.disabled = true;
+        return;
+      }
+      const b = buildBox(s);
+      dl.disabled = false;
+      view.innerHTML = draw(b.tris);
+      out.innerHTML = `<p>箱の外形: <strong>${f1(s.width)} × ${f1(s.depth)} × ${f1(s.height)} mm</strong><br />1区画の内寸: <strong>幅 ${f1(b.pocketW)} × 奥行 ${f1(b.pocketD)} × 深さ ${f1(b.pocketH)} mm</strong>(${s.cols * s.rows}区画)<br />材料の目安: ${f1(b.volumeCm3)} 立方cm(PLAで中まで詰めた場合 約${Math.round(b.volumeCm3 * PLA)}g)</p>`;
+    }
+
+    dl.addEventListener('click', () => {
+      const s = read();
+      if (typeof s === 'string') return;
+      const url = URL.createObjectURL(new Blob([toBinaryStl(buildBox(s).tris)], { type: 'model/stl' }));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `box_${s.width}x${s.depth}x${s.height}_${s.cols}x${s.rows}.stl`;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+    });
+    ids.forEach((id) => $(id).addEventListener('input', update));
+    update();
+  </script>
+</BaseLayout>
