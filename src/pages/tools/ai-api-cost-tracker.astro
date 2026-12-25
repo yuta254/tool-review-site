@@ -31,6 +31,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     <label>
       モデル:
       <select id="entryModel" style="padding:0.4rem; width:100%; max-width:320px;">
+        <option value="OpenAI gpt-6.3-astra">OpenAI gpt-6.3-astra</option>
         <option value="OpenAI gpt-6.2-astra">OpenAI gpt-6.2-astra</option>
         <option value="OpenAI gpt-6.2-sol">OpenAI gpt-6.2-sol</option>
         <option value="OpenAI gpt-6-astra">OpenAI gpt-6-astra</option>
@@ -39,10 +40,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <option value="OpenAI gpt-6-luna">OpenAI gpt-6-luna</option>
         <option value="Claude Fable 5.2">Claude Fable 5.2</option>
         <option value="Claude Fable 5.1">Claude Fable 5.1</option>
+        <option value="Claude Opus 5.6">Claude Opus 5.6</option>
         <option value="Claude Opus 5.5">Claude Opus 5.5</option>
+        <option value="Claude Sonnet 5.6">Claude Sonnet 5.6</option>
         <option value="Claude Sonnet 5.5">Claude Sonnet 5.5</option>
         <option value="Claude Haiku 5.5">Claude Haiku 5.5</option>
         <option value="Gemini 4 Carbon">Gemini 4 Carbon</option>
+        <option value="Gemini 4 Neon">Gemini 4 Neon</option>
+        <option value="Gemini Helium">Gemini Helium</option>
+        <option value="Gemini 4 Hydrogen">Gemini 4 Hydrogen</option>
         <option value="Gemini 4 Argon">Gemini 4 Argon</option>
         <option value="Gemini 3.8 Flash">Gemini 3.8 Flash</option>
         <option value="Gemini 3.1 Pro Preview">Gemini 3.1 Pro Preview</option>
@@ -117,7 +123,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 
     <h2>関連するツールと記事</h2>
     <ul>
-      <li>使う前に月の料金を見積もるなら <a href="/tools/ai-api-cost-calculator/">AI API料金計算ツール</a>(公式単価・2026年11月27日確認)</li>
+      <li>使う前に月の料金を見積もるなら <a href="/tools/ai-api-cost-calculator/">AI API料金計算ツール</a>(公式単価・2026年12月25日確認)</li>
       <li>文章のトークン数の目安は <a href="/tools/token-counter/">AIトークン数カウンター</a></li>
       <li>APIではなく月額プランにまとめる場合の料金は <a href="/reviews/chatgpt-claude-gemini-comparison/">ChatGPT Plus・Claude Pro・Google AI Pro の比較</a></li>
       <li>経費として処理するときの請求書と消費税の扱いは <a href="/reviews/ai-tools-japan-consumption-tax-invoice/">海外AIツールの消費税・インボイス対応一覧</a></li>

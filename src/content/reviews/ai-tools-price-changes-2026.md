@@ -3,6 +3,7 @@ title: "2026年のAIツール料金改定・プラン変更まとめ:公式発�
 seoTitle: "AIツールの料金改定まとめ2026:値上げ・新プラン一覧"
 description: "2026年にChatGPT・Claude・Gemini・GitHub Copilot・Cursor・Zoom・Notta・Notion・Zapier・ElevenLabsなどが公式に発表した値上げ・値下げ・新プラン・無料枠の変更・提供終了30件を、発表日・適用日・前後の金額・出典つきで一覧に。2026年12月8日に公式ページで確認。"
 pubDate: 2026-12-08
+updatedDate: 2026-12-25
 category: "ガイド"
 tags: ["料金", "料金改定", "値上げ", "新プラン", "AIツール", "サブスク"]
 affiliateDisclosure: false
@@ -71,6 +72,7 @@ affiliateDisclosure: false
 | — | 2026-11-01 | [Bolt.new](/reviews/bolt-new-review/) | 請求を Stripe の決済サービス **Link** が扱う形に。地域の法律で必要な **VAT・売上税を加算**(必要のない地域は総額が変わらない)。プランとトークンの枠は変わらない | [Bolt 公式ヘルプ](https://support.bolt.new/account-and-subscription/billing) | 2026-12-08 |
 | 2026-11-10 | 2026-12-01 | Gemini API | Gemini 4 Carbon・Argon の導入価格(100万トークンあたり入力2ドル・出力10ドル)が11月30日で終わり、**12月1日から入力4ドル・出力20ドル**。Argon は12月15日から AI Studio で選べなくなり、API は Carbon に回される | [Gemini API リリースノート](https://aistudio.google.com/docs/changelog)、[料金ページ](https://aistudio.google.com/docs/pricing) | 2026-12-08 |
 | 2026-11-17 | 2026-11-17 | [ElevenLabs](/reviews/elevenlabs-review/) | **Speech to Text(文字起こし)を音声1時間0.20ドル**(まとめて処理)・**0.22ドル**(リアルタイム)に。セルフサーブと Business の全プラン、Scribe の全モデルが対象。Enterprise は変更なし | [ElevenLabs 公式の変更履歴](https://elevenlabs.io/docs/changelog/2026/11/17) | 2026-12-08 |
+| — | 2026-12-15 | Gemini API | Gemini 4 Argon が非推奨になり、AI Studio で選べなくなった。既存のプロジェクトからの呼び出しは **Gemini 4 Carbon に回され、Carbon の料金**(入力4ドル・出力20ドル)。新しいプロジェクトからは呼び出せない | [Gemini API リリースノート](https://aistudio.google.com/docs/changelog) | 2026-12-25 |
 
 発表日の欄の「—」は、出所に発表の日付が書かれていないものです(適用日は書かれています)。Microsoft 365 の発表日は、2026年2月16日付の公式ページが「12月4日の発表」と書いているもので、2025年12月の発表と読んでいます。
 
@@ -82,6 +84,7 @@ affiliateDisclosure: false
 | --- | --- | --- | --- |
 | [Google AI Plus](/reviews/google-gemini-review/) | 1月の発表では月1,200円・200GB。12月8日の日本の公式ページでは **月725円・400GB** の表示。値下げの日付は書かれていない | [Google の日本のプランのページ](https://gemini.google/jp/subscriptions/?hl=ja) | 2026-12-08 |
 | [Cursor](/reviews/cursor-review/) | 料金ページが grok.com の料金ページへ転送され、**Free 0ドル・Plus 8ドル・Premium 30ドル・Super 100ドル・Ultra 200ドル**(月額・税別)の表示。旧プラン(Pro 月20ドル・Pro+ 月60ドルなど)は、変えたり解約したりしない限りそのまま続き、新しいプランに切り替えると元に戻せない | [料金ページ](https://grok.com/pricing)、[旧プランの説明](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) | 2026-12-08 |
+| [Plaud Team](/reviews/plaud-note-price-plans/) | 11月に表示されていた初年の特典価格(1人月3,373.33円)がなくなり、**1人月4,216.67円(年50,600円の一括払い)** の表示。日付は書かれていない | [PLAUD の料金ページ](https://jp.plaud.ai/pages/plaud-ai-plan-pricing) | 2026-12-25 |
 | [CapCut](/reviews/capcut-review/) | 自動リフレームが無料では使えなくなり、**Pro が必要**に。以前は無料の先行提供や期間限定のお試しだった。時期は書かれておらず、ヘルプの更新日は2026年4月9日 | [CapCut 公式ヘルプ](https://www.capcut.com/ja-jp/help/why-do-i-have-to-pay-for-auto-reframe) | 2026-12-08 |
 
 ## ツールごとの要点
@@ -111,7 +114,7 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 - **Adobe の個人向けプランの変更**: 公式ヘルプのページが自動の取得を拒否し(HTTP 403)、2026年の変更かどうかを確かめられませんでした。日本の金額は[Adobe Fireflyの記事](/reviews/adobe-firefly-review/)を見てください
 - **文賢の旧プランの販売終了の日時**: 12月8日に開いた公式の比較ページには、旧プランからの移行期間が2027年8月31日までと書かれていましたが、旧プランの販売終了の日時は見当たりませんでした。料金は[文賢の記事](/reviews/bunken-price-features/)にあります
 - **PLAUD の日本の料金改定**: 日本の公式ブログの値上げ(年12,000円→16,800円)は2025年の告知で、2026年の改定の告知は見つかりませんでした。料金は[PLAUDの料金プラン](/reviews/plaud-note-price-plans/)にあります
-- **Canva・Midjourney・Gamma の料金改定**: 2026年の改定の公式の告知は見つかりませんでした。Canva は、料金を変えるときは少なくとも60日前に知らせると公式に約束しています。Canva の12月4日までの期間限定の割引は[ブラックフライデーの記事](/reviews/ai-tools-black-friday-2026/)に載せています
+- **Canva・Midjourney・Gamma の料金改定**: 2026年の改定の公式の告知は見つかりませんでした。Canva は、料金を変えるときは少なくとも60日前に知らせると公式に約束しています。Canva の期間限定の割引(12月4日で終了)は[ブラックフライデーの記事](/reviews/ai-tools-black-friday-2026/)に載せています
 - **期間限定のセール**: ブラックフライデーなどの一時的な割引は、料金改定ではないため外しました
 
 ## 来年の見直しのときに確かめる点
@@ -125,19 +128,20 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 - **アプリ経由の価格**: Claude の Ultra は、月200ドルがウェブで申し込む場合の金額で、アプリ経由では異なる場合があると公式ヘルプに書かれています。スマートフォンのアプリで申し込んだ契約は、解約や変更もアプリのストア側で行います
 - **金額ではなく枠が変わる変更**: GitHub Copilot・Notion AI・Zapier・Suno のように、金額は同じでもクレジットやタスク、回数の数え方が変わったものがあります。去年と同じ使い方で足りるかは、管理画面の利用量で確かめてください
 
-### 2027年に予告されている変更(12月8日時点)
+### 2027年に予告されている変更(12月25日時点)
 
 | 予定日 | ツール | 内容 | 出所 |
 | --- | --- | --- | --- |
-| 2026-12-15 | Gemini API | Gemini 4 Argon が AI Studio で選べなくなり、API は Carbon の料金で処理 | [料金ページ](https://aistudio.google.com/docs/pricing) |
 | 2027-01-01 | Gemini API | Gemini 3.8 Flash の導入価格(100万トークンあたり入力0.75ドル・出力3.75ドル)が12月31日で終わり、入力1.50ドル・出力7.50ドルに | [料金ページ](https://aistudio.google.com/docs/pricing) |
 | 2027-01-01 | [Genspark](/reviews/genspark-perplexity-notebooklm-difference/) | 9月18日より前からの Plus・Pro の契約者の AI Chat・AI Image の今の使い方(5時間ごとの枠の範囲で無制限)は12月31日まで。1月1日からはその時のプランの条件 | [公式ヘルプ](https://www.genspark.ai/helpcenter/membership-plans) |
+| 2027-01-12 | Gemini API | Gemini 4 の全モデルで、キャッシュの書き込みに入力単価の1.25倍がかかるようになる。代わりに読み出しの95%引きが最低5分は効く形になる | [料金ページ](https://aistudio.google.com/docs/pricing) |
 | 2027-04-30 | [Amazon Q Developer](/reviews/amazon-q-developer-review/) | IDE プラグインと有料サブスクリプションのサポート終了 | [ユーザーガイド](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html) |
 
 ## この記事の確認
 
 - 確認者: 運営者
 - 確認日: 2026年12月8日
+- 2026年12月25日の追記: Gemini 4 Argon の提供の変更、2027年1月12日からの Gemini 4 のキャッシュの料金、Plaud Team の表示価格を足しました(ほかの行は12月8日の確認のまま)
 - 見た公式ページ: 各社の公式ブログ・公式ヘルプ・公式の変更履歴・料金ページ(表の「出所」の列のとおり)。自動の取得を拒否されて読めなかったページの内容は載せていません
 - 対象: 当サイトで扱っているツールのうち、2026年1月1日から12月8日までに発表または適用された変更。セールなど期間限定の割引は含めていません
 - 新しい告知が出たら、確認した日付とともにこのページに足します
