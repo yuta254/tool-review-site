@@ -3,9 +3,12 @@ title: "NottaのZoom・Teams・Google Meet連携:ボットの参加方法とプ�
 seoTitle: "Notta Zoom連携の方法とTeams・Meetの条件"
 description: "NottaをZoom・Teams・Google Meetの会議につなぐ方法を公式ヘルプで整理しました。手動招待・カレンダー連携・Zoomの自動追加・ボットなし録音の違い、フリー(1回3分まで)と有料プランの条件、会議ツールごとの注意点をまとめています(2026年11月5日確認)。"
 pubDate: 2026-11-05
+updatedDate: 2026-12-26
 category: "議事録・文字起こし"
 tags: ["Notta", "Zoom", "Microsoft Teams", "Google Meet", "文字起こし", "議事録", "連携"]
 ---
+
+**お知らせ(2026年12月26日)**: Notta は12月20〜22日にサービスが停止し、主要な機能は復旧しています。Notta Brain は利用が制限中で、2027年1月2日22時〜3日6時には計画停止があります。データへの影響の調査状況と補償は[Nottaのサービス停止と復旧後の状況](/reviews/notta-service-outage-december-2026/)にまとめました。
 
 ## この記事の結論
 

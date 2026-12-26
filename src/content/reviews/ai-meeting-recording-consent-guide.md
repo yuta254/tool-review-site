@@ -80,7 +80,7 @@ AI議事録の導入は、たいてい「どのツールを選ぶか」から始
 
 注意したいのは、Otter Notetaker はカレンダーをつなぐと、**標準の設定では会議リンクがある予定すべてに自動で参加する**ことです(公式ヘルプ)。社外の会議に意図せず入らないよう、使い始める前に自動参加の設定(「自分が主催の会議」「手動で選んだ会議」など)を確かめてください。録音前のお知らせメールが最初から「オン」かどうかは、確認したヘルプでははっきりしませんでした。
 
-詳しくは[Zoom AI Companionの記事](/reviews/zoom-ai-companion-review/)と[Otter.aiの記事](/reviews/otter-ai-review/)を参照してください。
+詳しくは[Zoom AI Companionの記事](/reviews/zoom-ai-companion-review/)と[Otter.aiの記事](/reviews/otter-ai-review/)を参照してください。Microsoft Teams と Google Meet で相手の画面に何が出るかは、[Teams・Google Meetの通知の一覧](/reviews/teams-google-meet-ai-notes-notification/)に分けて載せています。
 
 ## 決まったらツールを選ぶ
 

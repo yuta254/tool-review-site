@@ -3,10 +3,12 @@ title: "無料で使えるAI文字起こしの上限比較:Notta・Otter・tl;dv
 seoTitle: "文字起こし無料AIの上限比較:月何分・1回何分"
 description: "無料のAI文字起こし・議事録の上限を、各社公式の無料プランの表示で比べました。Notta(月120分・1回3分)、Otter.ai(月300分・1回30分)、tl;dv(AIメモは通算10会議)、PLAUD Starter(月300分・本体が前提)、Zoom・Googleまで整理(2026年11月5日確認)。"
 pubDate: 2026-11-05
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 category: "議事録・文字起こし"
 tags: ["文字起こし", "無料", "議事録", "Notta", "Otter.ai", "tl;dv", "PLAUD", "比較"]
 ---
+
+**お知らせ(2026年12月26日)**: Notta は12月20〜22日にサービスが停止し、主要な機能は復旧しています。Notta Brain は利用が制限中で、2027年1月2日22時〜3日6時には計画停止があります。データへの影響の調査状況と補償は[Nottaのサービス停止と復旧後の状況](/reviews/notta-service-outage-december-2026/)にまとめました。
 
 ## この記事の結論
 

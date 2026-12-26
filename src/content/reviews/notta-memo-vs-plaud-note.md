@@ -3,10 +3,12 @@ title: "Notta MemoとPLAUD Noteの違い:本体価格・録音・無料の文字
 seoTitle: "Notta MemoとPLAUD Noteの違い:価格と無料枠"
 description: "カード型AIボイスレコーダーのNotta MemoとPLAUD Noteを、本体価格・大きさ・電池・保存容量・通話の録り方・無料の文字起こし時間(月600分と月300分)・有料プランの1年目と2年目の総額・返品と保証で比較。公式ストアとヘルプの記載だけで整理(2026年11月3日確認)。"
 pubDate: 2026-11-03
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 category: "議事録・文字起こし"
 tags: ["Notta Memo", "PLAUD NOTE", "Notta", "PLAUD", "AIボイスレコーダー", "文字起こし", "比較"]
 ---
+
+**お知らせ(2026年12月26日)**: Notta は12月20〜22日にサービスが停止し、主要な機能は復旧しています。Notta Brain は利用が制限中で、2027年1月2日22時〜3日6時には計画停止があります。データへの影響の調査状況と補償は[Nottaのサービス停止と復旧後の状況](/reviews/notta-service-outage-december-2026/)にまとめました。
 
 ## この記事の結論
 

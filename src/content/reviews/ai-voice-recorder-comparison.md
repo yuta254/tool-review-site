@@ -3,10 +3,12 @@ title: "AIボイスレコーダーの比較:PLAUD・Notta Memo・HiDock・Comu�
 seoTitle: "AIボイスレコーダー比較:6社の価格・無料枠・返品"
 description: "AIボイスレコーダー6社(PLAUD・Notta Memo・HiDock・Comu・Soundcore Work・オートメモ)を、価格・重さ・録音時間・通話録音・無料の文字起こし枠・1〜2年目の総額・返品と保証で比較。買い切りで使えるか・日本製の有無も公式で整理(2026年11月3日・Comuは10日確認)。"
 pubDate: 2026-11-03
-updatedDate: 2026-12-25
+updatedDate: 2026-12-26
 category: "議事録・文字起こし"
 tags: ["AIボイスレコーダー", "PLAUD", "Notta Memo", "HiDock", "Comu", "Soundcore Work", "オートメモ", "文字起こし", "比較"]
 ---
+
+**お知らせ(2026年12月26日)**: Notta は12月20〜22日にサービスが停止し、主要な機能は復旧しています。Notta Brain は利用が制限中で、2027年1月2日22時〜3日6時には計画停止があります。データへの影響の調査状況と補償は[Nottaのサービス停止と復旧後の状況](/reviews/notta-service-outage-december-2026/)にまとめました。
 
 ## この記事の結論
 
