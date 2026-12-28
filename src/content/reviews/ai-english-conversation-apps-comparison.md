@@ -142,6 +142,8 @@ App Store で申し込んだ場合は、どのアプリも Apple ID のサブス
   <a class="cta" data-pr="speak" href="https://px.a8.net/svt/ejp?a8mat=4BGERH+6KYJJM+5PZU+5YRHE" rel="sponsored nofollow">【スピーク】</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGERH+6KYJJM+5PZU+5YRHE" alt="" data-pr="speak">
 </div>
 
+アプリを選ぶ前に、1日15分をどう使うかを決めたい場合は、[社会人が英語を話せるようになるための手順と時間の目安](/reviews/how-to-speak-english-working-adults/)を見てください。
+
 ## よくある質問
 
 **Q. AI英会話アプリは月払いと年払いのどちらが安いですか**

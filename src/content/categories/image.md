@@ -7,7 +7,7 @@ summary: "画像の生成AIと、背景除去・高画質化の編集ソフト�
 
 画像の道具は、新しい画像を作る「生成」と、手元の写真を整える「編集・高画質化」に分かれます。どちらを探しているかで、比べる項目が変わります。
 
-**生成した画像を仕事に使うなら、商用利用と公開の条件を先に見ます。** Adobe Fireflyは、独自モデルをライセンス取得済みのコンテンツとパブリックドメインで学習したとアドビが説明していますが、他社の「パートナーモデル」で作ったものはその説明の対象外です([Adobe Firefly](/reviews/adobe-firefly-review/))。[Leonardo AI](/reviews/leonardo-ai-review/)とIdeogramは無料プランの画像が公開され、Midjourneyは標準で公開、非公開にできるのはPro・Megaだけです。年間売上100万米ドルを超える会社がMidjourneyを使うには、ProかMegaが必要です。4つの違いは[画像生成AI4種の比較](/reviews/ai-image-generation-comparison/)にまとめています。
+**生成した画像を仕事に使うなら、商用利用と公開の条件を先に見ます。** Adobe Fireflyは、独自モデルをライセンス取得済みのコンテンツとパブリックドメインで学習したとアドビが説明していますが、他社の「パートナーモデル」で作ったものはその説明の対象外です([Adobe Firefly](/reviews/adobe-firefly-review/))。[Leonardo AI](/reviews/leonardo-ai-review/)の無料プランと、Ideogramの無料クレジット・従量課金の画像は公開され、Midjourneyは標準で公開、非公開にできるのはPro・Megaだけです。年間売上100万米ドルを超える会社がMidjourneyを使うには、ProかMegaが必要です。4つの違いは[画像生成AI4種の比較](/reviews/ai-image-generation-comparison/)にまとめています。
 
 **画像の中に文字を入れるなら、日本語は崩れる前提で考えます。** Ideogramは文字の描画を売りにしていますが、公式ヘルプで最も正確とされるのは英語です([Ideogram](/reviews/ideogram-review/))。Midjourneyも、画像内の文字は英字などのラテン文字が最も得意とされています([Midjourney](/reviews/midjourney-review/))。日本語の文字は、後から別のツールで載せる方が確実です。
 
@@ -20,7 +20,7 @@ summary: "画像の生成AIと、背景除去・高画質化の編集ソフト�
 | 製品 | 無料枠 | 最安の有料 | 日本語 | 確認日 |
 |---|---|---|---|---|
 | [Adobe Firefly](/reviews/adobe-firefly-review/) | 1日の上限つきで無料生成できる(毎日リセット) | Firefly Standard 月1,580円(税込・月々プラン) | 画面:対応/プロンプト:好きな言語で入力できる | 2026年11月3日・11月12日 |
-| [Ideogram](/reviews/ideogram-review/) | Google・Apple・Microsoftでサインインした無料アカウントに週30クレジット(量は変わることがある)。画像は公開 | Plus 月20ドル(月払い)/月15ドル(年払い時)・税別 | 画像内の文字:英語が最も正確とされ、日本語の描画は具体的な記載なし/画面:記事の確認範囲では記載なし | 2026年10月15日・11月3日 |
+| [Ideogram](/reviews/ideogram-review/) | 新しいアカウントは無料クレジットなし(2026年11月26日より前からの対象アカウントだけ週30)。画像は公開 | Plus 月20ドル(月払い)/月16ドル(年払い時)・税別 | 画像内の文字:英語が最も正確とされ、日本語の描画は具体的な記載なし/画面:記事の確認範囲では記載なし | 2026年11月3日・12月28日 |
 | [Leonardo AI](/reviews/leonardo-ai-review/) | Free:1日150トークン(生成物は公開) | Essential 月12ドル(月払い)/月10ドル(年払い時)・税別 | 記事の確認範囲では記載なし | 2026年11月3日・11月12日 |
 | [Midjourney](/reviews/midjourney-review/) | 無料プランなし(niji·journeyのアプリでの限定的な体験のみ) | Basic 月10ドル(月払い)/月8ドル(年払い時) | 画像内の文字:ラテン文字が最も得意/Conversational Mode:英語以外の言語も可 | 2026年11月3日 |
 | [Photoroom](/reviews/photoroom-review/) | 書き出し週25枚・月100枚まで。商用利用は不可 | Pro 月12.99ドル(月払い)/年89.99ドル(月あたり7.50ドル) | 記事の確認範囲では記載なし | 2026年11月3日 |

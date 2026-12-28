@@ -36,7 +36,7 @@ Zapier は、複数のアプリやサービスをコードを書かずにつな�
 | 無料お試し | 新規登録で Professional の14日間の無料トライアル。クレジットカード不要 | 同上(よくある質問) | 2026-11-22 |
 | 通貨 | 複数の通貨で支払い可。料金ページの通貨の選択肢に日本円(JPY)あり。円の価格は支払い時の為替で変わる場合があり、税を含まないと注記 | 同上 | 2026-11-27 |
 | 税 | サイトの表示価格は税抜。日本の請求先住所のセルフサービスの利用者には消費税が加算される場合がある | [Tax applied to Zapier charges](https://help.zapier.com/hc/en-us/articles/24024667874957-Tax-applied-to-Zapier-charges) | 2026-11-22 |
-| 請求書払い | 年払いの Team と Enterprise で請求書払い・電信送金が可能 | [料金ページ](https://zapier.com/pricing)(よくある質問) | 2026-11-22 |
+| 請求書払い | 請求書払い・電信送金は Enterprise だけ(11月22日の確認では年払いの Team も対象だった)。ほかはカード・PayPal・米国の銀行の ACH | [料金ページ](https://zapier.com/pricing)(よくある質問) | 2026-12-28 |
 | 日本語 | Zapier は英語のみ。ヘルプセンターと検索も英語のみ | [Can I change the language of my Zapier account?](https://help.zapier.com/hc/en-us/articles/35201074788877-Can-I-change-the-language-of-my-Zapier-account) | 2026-11-22 |
 | データの学習 | Enterprise は自社のコンテンツをモデルの学習と改善に使う対象から自動で外れる。ほかの利用者はいつでも申し出で外せる。委託先が顧客のコンテンツを自社の学習に使うことは禁止 | [AI Automation Platform: Legal and Compliance Information](https://zapier.com/legal/automation-platform-information)(2026年7月2日付) | 2026-11-22 |
 | 解約 | 解約ボタンはなく、Free プランを選ぶと解約になる。期間の終わりまで有料の機能が使える | [Cancel your Zapier plan](https://help.zapier.com/hc/en-us/articles/44507749747341-Cancel-your-Zapier-plan) | 2026-11-22 |
@@ -139,7 +139,7 @@ Professional を1年続けるなら、年払いの方が120ドル(約18,000円)�
 | 3ステップ以上の流れや条件分岐を作る | Professional | 複数ステップのZapは Professional 以上 |
 | 更新を早く拾いたい | Professional(2分)か Team(1分) | Free は15分おきの確認 |
 | 複数人で Zap やアプリ接続を共有する | Team | 25ユーザーまで、共有のワークスペースと接続 |
-| 請求書払いにしたい | 年払いの Team か Enterprise | 請求書払い・電信送金はこの2つ |
+| 請求書払いにしたい | Enterprise | 請求書払い・電信送金は Enterprise だけ(12月28日確認) |
 | 入力データを学習に使わせたくない | Enterprise、または申し出で外す | Enterprise は自動で除外、ほかは申し出の様式で除外 |
 | 日本語の画面が必須 | 他のツールと比べる | 画面とヘルプは英語のみ |
 

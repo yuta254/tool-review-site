@@ -3,7 +3,7 @@ title: "2026年のAIツール料金改定・プラン変更まとめ:公式発�
 seoTitle: "AIツールの料金改定まとめ2026:値上げ・新プラン一覧"
 description: "2026年にChatGPT・Claude・Gemini・GitHub Copilot・Cursor・Zoom・Notta・Notion・Zapier・ElevenLabsなどが公式に発表した値上げ・値下げ・新プラン・無料枠の変更・提供終了30件を、発表日・適用日・前後の金額・出典つきで一覧に。2026年12月8日に公式ページで確認。"
 pubDate: 2026-12-08
-updatedDate: 2026-12-25
+updatedDate: 2026-12-28
 category: "ガイド"
 tags: ["料金", "料金改定", "値上げ", "新プラン", "AIツール", "サブスク"]
 affiliateDisclosure: false
@@ -86,6 +86,7 @@ affiliateDisclosure: false
 | [Cursor](/reviews/cursor-review/) | 料金ページが grok.com の料金ページへ転送され、**Free 0ドル・Plus 8ドル・Premium 30ドル・Super 100ドル・Ultra 200ドル**(月額・税別)の表示。旧プラン(Pro 月20ドル・Pro+ 月60ドルなど)は、変えたり解約したりしない限りそのまま続き、新しいプランに切り替えると元に戻せない | [料金ページ](https://grok.com/pricing)、[旧プランの説明](https://docs.grok.com/build/agents-window/account/pricing/legacy-cursor-plans) | 2026-12-08 |
 | [Plaud Team](/reviews/plaud-note-price-plans/) | 11月に表示されていた初年の特典価格(1人月3,373.33円)がなくなり、**1人月4,216.67円(年50,600円の一括払い)** の表示。日付は書かれていない | [PLAUD の料金ページ](https://jp.plaud.ai/pages/plaud-ai-plan-pricing) | 2026-12-25 |
 | [CapCut](/reviews/capcut-review/) | 自動リフレームが無料では使えなくなり、**Pro が必要**に。以前は無料の先行提供や期間限定のお試しだった。時期は書かれておらず、ヘルプの更新日は2026年4月9日 | [CapCut 公式ヘルプ](https://www.capcut.com/ja-jp/help/why-do-i-have-to-pay-for-auto-reframe) | 2026-12-08 |
+| [Ideogram](/reviews/ideogram-review/) | **年払いの値上げ**(Plus 年180→192ドル、Pro 年504→576ドル、Team 1人年240→288ドル・税別)と、**Max(月125ドル・年1,188ドル)の新設**。月払いの Plus 20ドル・Pro 60ドルは同じ。11月22日の確認から12月28日までの間の変更。あわせて、11月26日(UTC)より後に作ったアカウントの**無料クレジットがなくなった** | [Ideogram の料金ページ](https://ideogram.ai/pricing)、[公式ヘルプ](https://docs.ideogram.ai/plans-and-billing/available-plans) | 2026-12-28 |
 
 ## ツールごとの要点
 
@@ -121,6 +122,7 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 
 契約を続けるか見直すときに、公式ページと自分の請求の画面で確かめておきたい点です。
 
+- **返金の期限**: 更新の請求に気づいたときに申請できるかどうかは、サービスごとに違います。[AIツールの返金条件と解約場所の一覧](/reviews/ai-tools-refund-cancel-list/)にまとめています
 - **年払いの更新日**: 値上げは「次の更新から」適用されるものがほとんどです。マネーフォワードは12月1日以降の更新から、Microsoft 365 は7月1日以降の更新から、Replit の Core の値下げは2月25日以降の更新からでした。年払いなら、改定から最大1年遅れて請求額が変わります。更新日はサービスの請求の画面に出ています
 - **年払いの満了で移る先**: GitHub Copilot の年払いの Pro・Pro+ は、満了すると Free に移ると公式に書かれています。自動で同じ条件のまま続くとは限らないため、満了の前に移り先を確かめてください
 - **為替**: ChatGPT・Claude・GitHub Copilot・Cursor などはドル建てです。円での請求額は、カード会社の換算のレートと手数料で月ごとに変わります。1年分の予算は、ドルの金額に余裕を見て組むと安全です。円の金額が公式に表示されている Google AI Plus・Notta・マネーフォワードは、この影響を受けません
@@ -142,6 +144,7 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 - 確認者: 運営者
 - 確認日: 2026年12月8日
 - 2026年12月25日の追記: Gemini 4 Argon の提供の変更、2027年1月12日からの Gemini 4 のキャッシュの料金、Plaud Team の表示価格を足しました(ほかの行は12月8日の確認のまま)
+- 2026年12月28日の追記: Ideogram の年払いの値上げ・Max の新設・無料クレジットの廃止を足しました
 - 見た公式ページ: 各社の公式ブログ・公式ヘルプ・公式の変更履歴・料金ページ(表の「出所」の列のとおり)。自動の取得を拒否されて読めなかったページの内容は載せていません
 - 対象: 当サイトで扱っているツールのうち、2026年1月1日から12月8日までに発表または適用された変更。セールなど期間限定の割引は含めていません
 - 新しい告知が出たら、確認した日付とともにこのページに足します

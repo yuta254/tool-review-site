@@ -83,6 +83,8 @@ affiliateDisclosure: false
 - **法人の個別契約(Enterprise・注文書・営業経由)では、請求書に消費税が載らないことがあります。** OpenAI・Notion・Slack・Zapier・ElevenLabs、Google Workspace(注文書で契約した場合)は、その場合は利用者がリバースチャージで申告すると書いています。Zoomはリセラーには消費税を請求しない場合があるとしています。
 - **自分の登録番号や会社名を請求書に入れたい場合**、入力場所を公式に案内しているのは、ChatGPT(「設定」→「Billing」→請求先情報の編集)・Claude(「設定」→「Billing」の支払い方法の「Update」)・Notion(「Settings」→「Billing」)・Canva(Billing details)・Cursor と Gamma(Stripeのポータル)などです。多くの会社は**発行済みの請求書は書き換えず、変更は次の請求書から**としています。
 
+カードではなく請求書払い(銀行振込)で契約したい場合は、[請求書払い・銀行振込ができるAIツールの一覧](/reviews/ai-tools-invoice-payment-list/)を見てください。
+
 ## 2割特例・簡易課税の人は登録番号の確認がどこまで要るか
 
 海外AIツールの請求書に登録番号があるかどうかは、消費税の**納付税額をどの方法で計算しているか**で重みが変わります。ここでは国税庁の[2割特例 特設ページ](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice_2tokurei.htm)、[令和8年度税制改正特集](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/invoice-review/index.htm)、インボイスQ&Aの[問103-3](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/103-3.pdf)・[問111](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/111.pdf)・[問112](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/112.pdf)・[問115-2](https://www.nta.go.jp/taxes/shiraberu/zeimokubetsu/shohi/keigenzeiritsu/pdf/qa/115-2.pdf)、タックスアンサーの[No.6505 簡易課税制度](https://www.nta.go.jp/taxes/shiraberu/taxanswer/shohi/6505.htm)に書かれている要件だけを、2026年11月29日に確認してまとめています。**自分がどれに当たるか、どれが有利かは、税務署か税理士に確認してください。**
