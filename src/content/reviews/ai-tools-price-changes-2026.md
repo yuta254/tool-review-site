@@ -139,6 +139,8 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 | 2027-01-12 | Gemini API | Gemini 4 の全モデルで、キャッシュの書き込みに入力単価の1.25倍がかかるようになる。代わりに読み出しの95%引きが最低5分は効く形になる | [料金ページ](https://aistudio.google.com/docs/pricing) |
 | 2027-04-30 | [Amazon Q Developer](/reviews/amazon-q-developer-review/) | IDE プラグインと有料サブスクリプションのサポート終了 | [ユーザーガイド](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html) |
 
+料金が変わりやすい中で年払いを選ぶかどうかは、[年払いは何か月使えば得か](/reviews/ai-tools-annual-vs-monthly-breakeven/)の表で判断できます。
+
 ## この記事の確認
 
 - 確認者: 運営者

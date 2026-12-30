@@ -139,6 +139,7 @@ affiliateDisclosure: false
 
 ## 関連する記事
 
+- [年払いは何か月使えば得か(18プランの計算)](/reviews/ai-tools-annual-vs-monthly-breakeven/)
 - [AIサービスを解約したあと、データはいつ消えるか](/reviews/ai-account-delete-data-retention/)
 - [海外AIツールの消費税・インボイス対応一覧](/reviews/ai-tools-japan-consumption-tax-invoice/)
 - [2026年のAIツール料金改定・プラン変更まとめ](/reviews/ai-tools-price-changes-2026/)
