@@ -133,6 +133,8 @@ Google Meetの文字起こし機能を使えるのは、Business Standard・Busi
   <a class="cta" data-pr="notta" href="https://px.a8.net/svt/ejp?a8mat=4BGCF5+64AELU+5988+5YRHE" rel="sponsored nofollow">【Notta】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGCF5+64AELU+5988+5YRHE" alt="" data-pr="notta">
 </div>
 
+有料プランや Teams・Zoom・Meet も含めた保存期間は[会議の録画・文字起こしの保存期間の一覧](/reviews/meeting-recording-transcript-retention/)で比べています。
+
 ## よくある質問
 
 **Q. 完全無料で、1時間の会議を最後まで文字起こしできるサービスはありますか?**

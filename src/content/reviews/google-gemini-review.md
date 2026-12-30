@@ -157,6 +157,11 @@ Basic 以上のプランは最大5人と追加料金なしで共有できると�
 **Q. 解約したら返金されますか。**
 公式ヘルプでは、ほとんどの国・地域でストレージプランの代金は返金されず、解約しても請求期間の終わりまでは使えると説明されています。Google Play や App Store で申し込んだ場合は、それぞれのストアの返金の決まりに従います(2026年11月22日確認)。
 
+会社での扱いを先に確かめたい人は、次の記事も見てください。
+
+- [会社の Google Workspace で Gemini を使う前の確認](/reviews/gemini-google-workspace-data-admin-settings/)
+- [生成AIに入れた内容は学習に使われるか(6サービスの比較)](/reviews/generative-ai-business-data-training-retention/)
+
 ## この記事の確認
 
 - 確認者: 運営者

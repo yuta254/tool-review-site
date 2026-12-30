@@ -139,6 +139,7 @@ affiliateDisclosure: false
 
 ## 関連する記事
 
+- [AIサービスを解約したあと、データはいつ消えるか](/reviews/ai-account-delete-data-retention/)
 - [海外AIツールの消費税・インボイス対応一覧](/reviews/ai-tools-japan-consumption-tax-invoice/)
 - [2026年のAIツール料金改定・プラン変更まとめ](/reviews/ai-tools-price-changes-2026/)
 - [無料で使えるAIツールの範囲](/reviews/ai-tools-free-tier-guide/)

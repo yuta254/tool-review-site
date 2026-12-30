@@ -163,6 +163,9 @@ ChatGPT は2025年1月1日から、Claude は2026年4月1日から、日本の�
 - 返金の期限と解約の場所: [AIツールの返金条件と解約場所の一覧](/reviews/ai-tools-refund-cancel-list/)
 - 会社で請求書払いにしたいとき: [請求書払い・銀行振込ができるAIツールの一覧](/reviews/ai-tools-invoice-payment-list/)
 
+- 会社で使う場合の学習・保存期間・管理者の権限の違いは、[生成AIに入れた内容は学習に使われるか(6サービスの比較)](/reviews/generative-ai-business-data-training-retention/)にまとめています。
+- 退会したあとのデータの扱いは、[AIサービスを解約したあと、データはいつ消えるか](/reviews/ai-account-delete-data-retention/)を見てください。
+
 ## この記事の確認
 
 - 確認者: 運営者

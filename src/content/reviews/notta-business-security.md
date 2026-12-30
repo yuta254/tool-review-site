@@ -116,6 +116,8 @@ tags: ["Notta", "セキュリティ", "法人", "AI学習", "SSO", "データ保
 
 参加者への伝え方は[AI議事録の録音同意ガイド](/reviews/ai-meeting-recording-consent-guide/)に整理しています。録音機から選ぶ場合は[PLAUDを会社で使うときのセキュリティ](/reviews/plaud-note-business-security/)も同じ項目で比べられます。
 
+Teams や Zoom など、ほかの会議ツールの保存期間は[会議の録画・文字起こしの保存期間の一覧](/reviews/meeting-recording-transcript-retention/)にあります。会社のルールの文例は[生成AIの社内ルールのひな形(A4で1枚)](/reviews/generative-ai-company-rules-template/)を見てください。
+
 ## よくある質問
 
 **Q. Nottaに録音した内容はAIの学習に使われますか**

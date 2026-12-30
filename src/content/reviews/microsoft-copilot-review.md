@@ -133,6 +133,12 @@ Microsoft の公式ドキュメントによると、Microsoft Graph 経由でア
 **Q. 契約してすぐやめたら返金されますか。**
 公式ページの注記では、有料サブスクリプションの開始から7日間はキャンセルでき、その期間中のキャンセルは按分計算で払い戻されるとされています。キャンセルすると関連するデータはすべて削除されます(2026年11月22日確認)。
 
+会社での扱いを先に確かめたい人は、次の記事も見てください。
+
+- [Microsoft 365 Copilot を入れる前の権限の見直し](/reviews/microsoft-365-copilot-permission-check/)
+- [生成AIに入れた内容は学習に使われるか(6サービスの比較)](/reviews/generative-ai-business-data-training-retention/)
+- [生成AIの社内ルールのひな形(A4で1枚)](/reviews/generative-ai-company-rules-template/)
+
 ## この記事の確認
 
 - 確認者: 運営者
