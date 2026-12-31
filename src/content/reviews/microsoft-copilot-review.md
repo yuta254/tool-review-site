@@ -1,17 +1,17 @@
 ---
 title: "Microsoft 365 Copilotとは:Word・Excel・Teamsでできることと料金"
 seoTitle: "Microsoft 365 Copilotの料金とできること"
-description: "Word・Excel・PowerPoint・Outlook・Teamsに組み込まれたMicrosoft 365 Copilotの法人向け料金(年払い・月払い・税抜)、2026年12月31日までの割引キャンペーン、7日以内の解約と返金、従量課金になる機能、無料のCopilot Chatとの違い、データの扱いを公式情報で整理(2026年11月22日確認)。"
+description: "Word・Excel・PowerPoint・Outlook・Teamsに組み込まれたMicrosoft 365 Copilotの法人向け料金(年払い・月払い・税抜)、2026年12月31日で期限の割引と通常価格、7日以内の解約と返金、従量課金になる機能、無料のCopilot Chatとの違い、データの扱いを公式情報で整理(2026年12月31日確認)。"
 pubDate: 2026-07-06
-updatedDate: 2026-11-22
+updatedDate: 2026-12-31
 category: "業務効率化・タスク管理"
 tags: ["Microsoft Copilot", "Microsoft 365", "Office", "AIアシスタント"]
 ---
 
 ## この記事の結論
 
-- 既存の Microsoft 365 Business プランに足す **Microsoft 365 Copilot Business** は、年払いで1ユーザー月¥2,698(通常¥3,148)、月払いで月¥3,778。いずれも**消費税抜き**(2026年11月22日に公式ページで確認)
-- ¥2,698 は **2026年7月1日〜12月31日の割引キャンペーン**で、年間契約が必要、割引は**初年度だけ**。対象のビジネスプランを使っている既存の顧客に限られる
+- 既存の Microsoft 365 Business プランに足す **Microsoft 365 Copilot Business** は、年払いで1ユーザー月¥3,148(通常価格)、月払いで月¥3,778。いずれも**消費税抜き**(2026年12月31日に公式ページで確認)
+- 年払いの割引価格 ¥2,698 は **2026年7月1日〜12月31日のキャンペーン**のもの。1月以降に延長するという案内は、12月31日の時点の公式ページにはない。年間契約が必要、割引は**初年度だけ**。対象のビジネスプランを使っている既存の顧客に限られていた
 - Copilot を含むセットは Business Standard が年払いで月¥3,523(月払い¥4,228)、Business Premium が年払いで月¥4,797(月払い¥5,756)
 - 有料サブスクリプションは**開始から7日以内**ならキャンセルでき、日割りで返金される。キャンセルすると関連するデータはすべて削除される
 - Web の情報を土台にした AI チャット「Copilot Chat」は、対象の Microsoft 365 プランに**追加費用なし**で含まれる。Copilot Cowork・Copilot Code・Copilot Autopilot・Work IQ API などの高度な機能は**使った量に応じた従量課金**
@@ -37,6 +37,7 @@ Microsoft 365 Copilot は、Word・Excel・PowerPoint・Outlook・Teams など�
 | 解約・返金 | 有料サブスクリプションの開始から7日間はキャンセル可能で、按分計算で払い戻し。キャンセルは Microsoft 365 管理センターでいつでも可能。キャンセルすると関連データはすべて削除 | 同上(注記) | 2026-11-22 |
 | 無料で使える範囲 | Copilot Chat は対象の Microsoft 365 プランに追加費用なしで含まれる | 同上(よくある質問) | 2026-11-22 |
 | 従量課金 | Copilot Cowork・Copilot Code・Copilot Autopilot・Work IQ API など。Copilot クレジットを使い、管理センターの Cost Management で設定 | 同上(よくある質問) | 2026-11-22 |
+| クレジットの前払いパック | 25,000クレジットの定価が、2027年1月1日から1テナント月200ドル→**月250ドル**。新しい購入と更新が対象で、契約中の分は契約の条件のまま | [Partner Center のお知らせ(2026年12月16日)](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december) | 2026-12-31 |
 | データの学習 | Microsoft Graph 経由のプロンプト・応答・データは基礎 LLM の学習に使われない | [Microsoft Copilot のデータ、プライバシー、セキュリティ](https://learn.microsoft.com/ja-jp/copilot/microsoft-365/microsoft-365-copilot-privacy) | 2026-11-22 |
 | 日本語 | 対応言語の一覧に日本語あり。Copilot が対応する言語は画面で選べる言語より少ない | [Microsoft Copilot でサポートされている言語](https://support.microsoft.com/ja-jp/microsoft-365-copilot/supported-languages-for-microsoft-365-copilot) | 2026-11-22 |
 | 請求書 | 管理センターで請求書を表示し PDF で取得できる。国・地域によって Microsoft の住所と税IDがフッターに載る場合がある | [Microsoft MOSA 課金アカウントの請求書を理解する](https://learn.microsoft.com/ja-jp/microsoft-365/commerce/billing-and-payments/understand-your-invoice2?view=o365-worldwide) | 2026-11-22 |
@@ -95,7 +96,7 @@ Copilot Business はアドオンなので、もとの Microsoft 365 Business プ
 | 条件 | 選び方 | 理由(公式の記載) |
 | --- | --- | --- |
 | まず Web の情報を土台にした AI チャットだけでよい | Copilot Chat | 対象の Microsoft 365 プランに追加費用なしで含まれる |
-| すでに Microsoft 365 Business を契約していて、アプリ内の Copilot を足したい | Copilot Business(アドオン) | 利用中のプランに追加。2026年12月31日までは初年度の割引あり |
+| すでに Microsoft 365 Business を契約していて、アプリ内の Copilot を足したい | Copilot Business(アドオン) | 利用中のプランに追加。2026年12月31日まで初年度の割引があった。1月以降は通常価格(月¥3,148)で見積もる |
 | Office アプリも法人メールもまだない | Business Standard(Copilot を含む) | Office アプリ・法人メール・Copilot のセット |
 | セキュリティの機能もまとめたい | Business Premium(Copilot を含む) | 脅威からの保護や機密データの保護を含む |
 | Teams は別の会議ツールを使っている | Teams が含まれないプランを比べる | Teams なしの組み合わせの価格が別に表示されている |

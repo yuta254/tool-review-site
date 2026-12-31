@@ -9,9 +9,10 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   </p>
 
   <p class="disclosure">
-    ※料金は2026年12月25日に各社の公式料金ページで確認しました(<a href="https://developers.openai.com/api/docs/pricing" rel="nofollow noopener" target="_blank">OpenAI</a>・<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="nofollow noopener" target="_blank">Anthropic</a>・<a href="https://aistudio.google.com/docs/pricing" rel="nofollow noopener" target="_blank">Google</a>)。100万トークンあたりの標準料金(米ドル)で、長いプロンプトの割増やキャッシュ・バッチ割引は含みません。前回(11月3日)から載せていたモデルの単価は変わっていません。11月27日に、新しく載ったモデル(gpt-6.2-astra・gpt-6.2-sol・Claude Fable 5.2・Gemini 4 Carbon)を足しました。<br />
+    ※料金は2026年12月31日に各社の公式料金ページで確認しました(<a href="https://developers.openai.com/api/docs/pricing" rel="nofollow noopener" target="_blank">OpenAI</a>・<a href="https://platform.claude.com/docs/en/about-claude/pricing" rel="nofollow noopener" target="_blank">Anthropic</a>・<a href="https://aistudio.google.com/docs/pricing" rel="nofollow noopener" target="_blank">Google</a>)。100万トークンあたりの標準料金(米ドル)で、長いプロンプトの割増やキャッシュ・バッチ割引は含みません。前回(11月3日)から載せていたモデルの単価は変わっていません。11月27日に、新しく載ったモデル(gpt-6.2-astra・gpt-6.2-sol・Claude Fable 5.2・Gemini 4 Carbon)を足しました。<br />
     ※長いプロンプトの割増の例: OpenAIの gpt-6 系のモデルは入力27.2万トークン超、Gemini 3.1 Pro Previewは20万トークン超、Claude Haiku 5.5は10万トークン超で単価が上がります。<br />
-    ※値上げの予定: Gemini 3.8 Flash は2027年1月1日から入力$1.50 / 出力$7.50になります。Gemini 4 の全モデルは2027年1月12日から、キャッシュの書き込みに入力単価の1.25倍がかかると公式ページに記載されています(このツールの計算には入りません)。<br />
+    ※値上げの予定: Gemini 3.8 Flash と 3.6 Flash は2027年1月1日から入力$1.50 / 出力$7.50になります。Gemini 4 の全モデルは2027年1月12日から、キャッシュの書き込みに入力単価の1.25倍がかかると公式ページに記載されています(このツールの計算には入りません)。<br />
+    ※終了が決まっているモデル: gpt-4o・gpt-4o-mini・gpt-4.1・gpt-4.1-mini は2027年1月14日、Claude Opus 4.5 は1月22日に提供が終わります。乗り換えの前後を比べられるように、選択肢の下のほうに入れています(<a href="/reviews/ai-api-model-shutdown-dates-2027/">2027年に終わるモデルの一覧</a>)。<br />
     ※料金は改定されるため、実際の料金は各社の公式サイトでご確認ください。
   </p>
 
@@ -42,7 +43,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         <option value="1.50,7.50">Gemini 3.8 Flash(入力$1.50 / 出力$7.50・2027年1月1日から)</option>
         <option value="2.00,12.00">Gemini 3.1 Pro Preview(入力$2.00 / 出力$12.00)</option>
         <option value="0.30,2.50">Gemini 3.5 Flash-Lite(入力$0.30 / 出力$2.50)</option>
-        <option value="2.50,10.00">OpenAI gpt-4o(旧モデル・入力$2.50 / 出力$10.00)</option>
+        <option value="2.50,10.00">OpenAI gpt-4o(2027年1月14日で終了・入力$2.50 / 出力$10.00)</option>
+        <option value="0.15,0.60">OpenAI gpt-4o-mini(2027年1月14日で終了・入力$0.15 / 出力$0.60)</option>
+        <option value="2.00,8.00">OpenAI gpt-4.1(2027年1月14日で終了・入力$2.00 / 出力$8.00)</option>
+        <option value="0.40,1.60">OpenAI gpt-4.1-mini(2027年1月14日で終了・入力$0.40 / 出力$1.60)</option>
+        <option value="5.00,25.00">Claude Opus 4.5(2027年1月22日で終了・入力$5.00 / 出力$25.00)</option>
       </select>
     </label><br /><br />
     <label>1回あたりの入力トークン数: <input type="number" id="inputTokens" value="1000" style="padding:0.4rem; width:150px;" /></label><br /><br />

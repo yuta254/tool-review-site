@@ -3,7 +3,7 @@ title: "2026年のAIツール料金改定・プラン変更まとめ:公式発�
 seoTitle: "AIツールの料金改定まとめ2026:値上げ・新プラン一覧"
 description: "2026年にChatGPT・Claude・Gemini・GitHub Copilot・Cursor・Zoom・Notta・Notion・Zapier・ElevenLabsなどが公式に発表した値上げ・値下げ・新プラン・無料枠の変更・提供終了30件を、発表日・適用日・前後の金額・出典つきで一覧に。2026年12月8日に公式ページで確認。"
 pubDate: 2026-12-08
-updatedDate: 2026-12-28
+updatedDate: 2026-12-31
 category: "ガイド"
 tags: ["料金", "料金改定", "値上げ", "新プラン", "AIツール", "サブスク"]
 affiliateDisclosure: false
@@ -130,13 +130,15 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 - **アプリ経由の価格**: Claude の Ultra は、月200ドルがウェブで申し込む場合の金額で、アプリ経由では異なる場合があると公式ヘルプに書かれています。スマートフォンのアプリで申し込んだ契約は、解約や変更もアプリのストア側で行います
 - **金額ではなく枠が変わる変更**: GitHub Copilot・Notion AI・Zapier・Suno のように、金額は同じでもクレジットやタスク、回数の数え方が変わったものがあります。去年と同じ使い方で足りるかは、管理画面の利用量で確かめてください
 
-### 2027年に予告されている変更(12月25日時点)
+### 2027年に予告されている変更(12月31日時点)
 
 | 予定日 | ツール | 内容 | 出所 |
 | --- | --- | --- | --- |
-| 2027-01-01 | Gemini API | Gemini 3.8 Flash の導入価格(100万トークンあたり入力0.75ドル・出力3.75ドル)が12月31日で終わり、入力1.50ドル・出力7.50ドルに | [料金ページ](https://aistudio.google.com/docs/pricing) |
+| 2027-01-01 | Gemini API | Gemini 3.8 Flash と 3.6 Flash の単価(100万トークンあたり入力0.75ドル・出力3.75ドル)が12月31日で終わり、**入力1.50ドル・出力7.50ドル**に。3.8 Flash の読み上げ用のモデルも2倍 | [料金ページ](https://aistudio.google.com/docs/pricing) |
+| 2027-01-01 | [Microsoft](/reviews/microsoft-copilot-review/) | **Copilot Credits の前払いパック**(25,000クレジット)の定価が、1テナント月200ドルから**月250ドル**に。教育機関・非営利団体の割引もなくなる。どちらも新しい購入と更新が対象で、契約中の分は契約の条件のまま | [Partner Center のお知らせ(12月16日)](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december) |
 | 2027-01-01 | [Genspark](/reviews/genspark-perplexity-notebooklm-difference/) | 9月18日より前からの Plus・Pro の契約者の AI Chat・AI Image の今の使い方(5時間ごとの枠の範囲で無制限)は12月31日まで。1月1日からはその時のプランの条件 | [公式ヘルプ](https://www.genspark.ai/helpcenter/membership-plans) |
 | 2027-01-12 | Gemini API | Gemini 4 の全モデルで、キャッシュの書き込みに入力単価の1.25倍がかかるようになる。代わりに読み出しの95%引きが最低5分は効く形になる | [料金ページ](https://aistudio.google.com/docs/pricing) |
+| 2027-01-14 | OpenAI API | gpt-4o・gpt-4o-mini・gpt-4.1・gpt-4.1-mini の提供が終わる。ほかのモデルと Claude・Gemini の終了日は[2027年に終わる API のモデルの一覧](/reviews/ai-api-model-shutdown-dates-2027/)に | [終了の予定表](https://developers.openai.com/api/docs/deprecations) |
 | 2027-04-30 | [Amazon Q Developer](/reviews/amazon-q-developer-review/) | IDE プラグインと有料サブスクリプションのサポート終了 | [ユーザーガイド](https://docs.aws.amazon.com/amazonq/latest/qdeveloper-ug/q-developer-ide-end-of-support.html) |
 
 料金が変わりやすい中で年払いを選ぶかどうかは、[年払いは何か月使えば得か](/reviews/ai-tools-annual-vs-monthly-breakeven/)の表で判断できます。
@@ -147,6 +149,7 @@ ChatGPT Atlas は8月9日に停止しました。Amazon Q Developer は5月15日
 - 確認日: 2026年12月8日
 - 2026年12月25日の追記: Gemini 4 Argon の提供の変更、2027年1月12日からの Gemini 4 のキャッシュの料金、Plaud Team の表示価格を足しました(ほかの行は12月8日の確認のまま)
 - 2026年12月28日の追記: Ideogram の年払いの値上げ・Max の新設・無料クレジットの廃止を足しました
+- 2026年12月31日の追記: 2027年の予定に、Microsoft の Copilot Credits の前払いパックの値上げ、Gemini 3.6 Flash、OpenAI の gpt-4o などの API の終了を足しました
 - 見た公式ページ: 各社の公式ブログ・公式ヘルプ・公式の変更履歴・料金ページ(表の「出所」の列のとおり)。自動の取得を拒否されて読めなかったページの内容は載せていません
 - 対象: 当サイトで扱っているツールのうち、2026年1月1日から12月8日までに発表または適用された変更。セールなど期間限定の割引は含めていません
 - 新しい告知が出たら、確認した日付とともにこのページに足します
